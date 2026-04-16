@@ -1,0 +1,1984 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "3 quarter Split Sleeve , Belted Peplum shirt, burgundy",
+      "description": "3 quarter Split Sleeve , Belted Peplum shirt, burgundy",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/3 quarter Split Sleeve , Belted Peplum shirt, burgundy/15675007432902616244.jpeg",
+        "assets/Lilly App - Latest Products/blouses/3 quarter Split Sleeve , Belted Peplum shirt, burgundy/15675007441133782733.jpeg",
+        "assets/Lilly App - Latest Products/blouses/3 quarter Split Sleeve , Belted Peplum shirt, burgundy/15675007443461694800.jpeg",
+        "assets/Lilly App - Latest Products/blouses/3 quarter Split Sleeve , Belted Peplum shirt, burgundy/15675007462551541366.jpeg",
+        "assets/Lilly App - Latest Products/blouses/3 quarter Split Sleeve , Belted Peplum shirt, burgundy/15675007462992959365.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+      "product_key": "Sleeve Belted Peplum shirt burgundy",
+      "matching_product": [2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+      "color": ["Burgundy"],
+      "price": "690 LE",
+      "category": 1
+    },
+    {
+      "id": 2,
+      "title": "Floral & Polka Dot Pattern Tie Neck Cap Sleeve Blouse",
+      "description": "Floral & Polka Dot Pattern Tie Neck Cap Sleeve Blouse",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Floral, Polka Dot, Tie Neck, Cap Sleeve/1644663514ef13e87eb7e2d23e1dc09f1dafbebb5e.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Floral, Polka Dot, Tie Neck, Cap Sleeve/1644663518ecc242bdef4ab14ec3fc3cd51904fcea.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Floral, Polka Dot, Tie Neck, Cap Sleeve/16446635130b0a5393a3da4c467eda1f081c45fd03.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Floral, Polka Dot, Tie Neck, Cap Sleeve/16446635161b3e75a7ebb74928a6ac14c670eaef45.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Floral, Polka Dot, Tie Neck, Cap Sleeve/16446635196231a9f71eb057648f1febd9d4a3e688.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","pear","apple"],
+      "relatedProducts": [1,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+      "product_key": "Floral, Polka Dot, Tie Neck, Cap Sleeve",
+      "matching_product": [1,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+      "color": ["Ivory"],
+      "price": "800 LE",
+      "category": 1
+    },
+    {
+      "id": 3,
+      "title": "butterfly Sleeves, Solid Women Red Top",
+      "description": "butterfly Sleeves, Solid Women Red Top",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/butterfly Sleeves, Red/m-viv-tee-109-s-vivient-original-imafxfgbahxpyf6r.jpeg",
+        "assets/Lilly App - Latest Products/blouses/butterfly Sleeves, Red/m-viv-tee-109-s-vivient-original-imafxfgbmjnnruqz.jpeg",
+        "assets/Lilly App - Latest Products/blouses/butterfly Sleeves, Red/s-adl-tee-109-elizy-original-imafw5d2pnggc5kq.jpeg",
+        "assets/Lilly App - Latest Products/blouses/butterfly Sleeves, Red/s-adl-tee-109-elizy-original-imafw5d2pnggc5kq.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["Rectangle","pear","apple"],
+      "relatedProducts": [1,2,4,5,6,7,8,9,10,11,12,13,14,15,16],
+      "product_key": "Butterfly Sleeves, Red",
+      "matching_product": [1,2,4,5,6,7,8,9,10,11,12,13,14,15,16],
+      "color": ["Red"],
+      "price": "1020 LE",
+      "category": 1
+    },
+    {
+      "id": 4,
+      "title": "Embroidery Fringe Detail Peplum, V-neck Blouse, long bishop sleeve",
+      "description": "Embroidery Fringe Detail Peplum, V-neck Blouse, long bishop sleeve",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Embroidery Fringe Detail, Peplum, V-neck, long bishop sleeve/1628736445b09692129e8d4d14b625ab44cf33d8a4.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Embroidery Fringe Detail, Peplum, V-neck, long bishop sleeve/1628736446a878de2bfe48aff105cfad1c7510c2af.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Embroidery Fringe Detail, Peplum, V-neck, long bishop sleeve/16287364372fd5f23da954a5e883e943c9ade3ec84.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Embroidery Fringe Detail, Peplum, V-neck, long bishop sleeve/16287364397db14e406f845c51d51120beb482c03e.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Embroidery Fringe Detail, Peplum, V-neck, long bishop sleeve/162873644142cf59effab0c23e3089eec8e09698b3.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16],
+      "product_key": "Embroidery Fringe Detail Peplum V-neck Blouse",
+      "matching_product": [1,2,3,5,6,7,8,9,10,11,12,13,14,15,16],
+      "color": ["White"],
+      "price": "820 LE",
+      "category": 1
+    },
+    {
+      "id": 5,
+      "title": "Eyelet Embroidery Sleeve V-Neck Tee, ruffle butterfly sleeve",
+      "description": "Eyelet Embroidery Sleeve V-Neck Tee, ruffle butterfly sleeve",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Eyelet Embroidery Sleeve, V-Neck, Ruffle, butterfly Sleeves/1624215927b29fc8518c653e324664aa3716f14814.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Eyelet Embroidery Sleeve, V-Neck, Ruffle, butterfly Sleeves/1624215933b422b8e3e4b7ea32bda4794fdb6bf77d.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Eyelet Embroidery Sleeve, V-Neck, Ruffle, butterfly Sleeves/162421593092e28e406ae5fa562a4d697b30a2323f.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Eyelet Embroidery Sleeve, V-Neck, Ruffle, butterfly Sleeves/162421593635c2fe6c9d3f35de3f75652e20477e46.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [1,2,3,4,6,7,8,9,10,11,12,13,14,15,16],
+      "product_key": "Eyelet Embroidery Sleeve V-Neck",
+      "matching_product": [1,2,3,4,6,7,8,9,10,11,12,13,14,15,16],
+      "color": ["White"],
+      "price": "1370 LE",
+      "category": 1
+    },
+    {
+      "id": 6,
+      "title": "Floral Print, Tie Split Sleeve, round neck Top",
+      "description": "Floral Print, Tie Split Sleeve, round neck Top",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Floral, Tie Split Sleeve, round neck/1588039958a62ba96237da5b322deb83ec876b2b01.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Floral, Tie Split Sleeve, round neck/15880399549de982d1509da7ec16503950b9f32ee6.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Floral, Tie Split Sleeve, round neck/15880399685db6be2104a7128d0e95e547c03ae097.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Floral, Tie Split Sleeve, round neck/15880399734d0f65fa87e1abaca5128185eb717d64.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","apple"],
+      "relatedProducts": [1,2,3,4,5,7,8,9,10,11,12,13,14,15,16],
+      "product_key": "Floral, Tie Split Sleeve",
+      "matching_product": [1,2,3,4,5,7,8,9,10,11,12,13,14,15,16],
+      "color": ["White","Olive","Burgundy","Baby blue"],
+      "price": "1020 LE",
+      "category": 1
+    },
+    {
+      "id": 7,
+      "title": "Swiss Dot, Lettuce Trim, long bishop sleeve Crop, Milkmaid Blouse",
+      "description": "Swiss Dot, Lettuce Trim, long bishop sleeve Crop, Milkmaid Blouse",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/long bishop sleeve Crop, square neck/1629101139b28e707897b42e6f2cc3e93baf51c607.jpeg",
+        "assets/Lilly App - Latest Products/blouses/long bishop sleeve Crop, square neck/16291011418b2744a4a9788860460f51e769eba0d6.jpeg",
+        "assets/Lilly App - Latest Products/blouses/long bishop sleeve Crop, square neck/16291011443d1cc62c4c02b63b9096465453f753e7.jpeg",
+        "assets/Lilly App - Latest Products/blouses/long bishop sleeve Crop, square neck/1629101146770cc873a9faad250ad50e4c95e583c9.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear","apple"],
+      "relatedProducts": [1,2,3,4,5,6,8,9,10,11,12,13,14,15,16],
+      "product_key": "long bishop sleeve Crop, square neck",
+      "matching_product": [1,2,3,4,5,6,8,9,10,11,12,13,14,15,16],
+      "color": ["Green"],
+      "price": "820 LE",
+      "category": 1
+    },
+    {
+      "id": 8,
+      "title": "Notch Neck, Batwing Sleeve",
+      "description": "Notch Neck, short Batwing Sleeve, white Solid Blouse",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Notch Neck, Batwing Sleeve/1630915650d8f957d5355b0bb1eb0023752a6ad21a.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Notch Neck, Batwing Sleeve/16309156553a5c20d08596f5952ec81be7d7eb17ca.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Notch Neck, Batwing Sleeve/163091566222b2ae22bceeab24e3a3c0d9e8d29ea0.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Notch Neck, Batwing Sleeve/163091567269daa2cfd629f423f3f1824caba42c51.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear"],
+      "relatedProducts": [1,2,3,4,5,6,7,9,10,11,12,13,14,15,16],
+      "product_key": "Notch Neck, Batwing Sleeve",
+      "matching_product": [1,2,3,4,5,6,7,9,10,11,12,13,14,15,16],
+      "color": ["White"],
+      "price": "820 LE",
+      "category": 1
+    },
+    {
+      "id": 9,
+      "title": "Off-shoulder Floral Print Blouse",
+      "description": "Off-shoulder Floral Print Blouse",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Off-shoulder, Floral/1648885341a94861ae91b5c350085afb2c8a5302b4.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Off-shoulder, Floral/1648885345ec373842342c413862e95ca566086ef1.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Off-shoulder, Floral/16488853437d70a71049bbf0a468207ae543bcb664.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Off-shoulder, Floral/16488853469e8f435be0a949d3cd33df1316aa84ee.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","apple"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,10,11,12,13,14,15,16],
+      "product_key": "Off-shoulder, Floral",
+      "matching_product": [1,2,3,4,5,6,7,8,10,11,12,13,14,15,16],
+      "color": ["White","Red","Blue"],
+      "price": "1050 LE",
+      "category": 1
+    },
+    {
+      "id": 10,
+      "title": "Oversized flannel shirt with a collar, Large chest pocket, dropped shoulders",
+      "description": "Oversized flannel shirt with a collar, Large chest pocket, dropped shoulders",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Oversized, Bust Pockets, dropped shoulders/3cec24d80e3648750392268179d940f50274a3f6.jpg",
+        "assets/Lilly App - Latest Products/blouses/Oversized, Bust Pockets, dropped shoulders/09cae729efbbdce2c991e437b7d190d0c389a58e.jpg",
+        "assets/Lilly App - Latest Products/blouses/Oversized, Bust Pockets, dropped shoulders/46e2f512d653ef1776e96001b8eb925f9fda0987.jpg",
+        "assets/Lilly App - Latest Products/blouses/Oversized, Bust Pockets, dropped shoulders/b63ddabf4d7237c253dd9c83dd0773d8c6c751b1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","pear"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,9,11,12,13,14,15,16],
+      "product_key": "Oversized, Bust Pockets",
+      "matching_product": [1,2,3,4,5,6,7,8,9,11,12,13,14,15,16],
+      "color": ["Brown"],
+      "price": "950 LE",
+      "category": 1
+    },
+    {
+      "id": 11,
+      "title": "short Puff-sleeved boat-neck top, black",
+      "description": "short Puff-sleeved boat-neck top, black",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/puff sleeves, boat neck, black/39e709f61533d3f219ce8d2ff1258eeb3ab848e9.jpg",
+        "assets/Lilly App - Latest Products/blouses/puff sleeves, boat neck, black/443b6bbb443d8e8358643f7c03edb1b96a7e3d66.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,9,10,12,13,14,15,16],
+      "product_key": "puff sleeves, boat neck, black",
+      "matching_product": [1,2,3,4,5,6,7,8,9,10,12,13,14,15,16],
+      "color": ["Black"],
+      "price": "1550 LE",
+      "category": 1
+    },
+    {
+      "id": 12,
+      "title": "Pussy bow pink shirt with long sleeves",
+      "description": "Pussy bow pink shirt with long sleeves",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Pussy bow, pink, long sleeves/V3912AZ_22SP_BR105_01_01.jpg",
+        "assets/Lilly App - Latest Products/blouses/Pussy bow, pink, long sleeves/V3912AZ_22SP_BR105_02_01.jpg",
+        "assets/Lilly App - Latest Products/blouses/Pussy bow, pink, long sleeves/V3912AZ_22SP_BR105_05_01.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,9,10,11,13,14,15,16],
+      "product_key": "Pussy bow, pink, long sleeves",
+      "matching_product": [1,2,3,4,5,6,7,8,9,10,11,13,14,15,16],
+      "color": ["Beige"],
+      "price": "800 LE",
+      "category": 1
+    },
+    {
+      "id": 13,
+      "title": "Rolled Cuff Dolman Sleeve Top, colorful",
+      "description": "Rolled Cuff Dolman Sleeve Top, colorful",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/rolled-up sleeves, Dolman sleeves, colorful/1646274782fdbfb0834a8687aa895921903ad01d24.jpeg",
+        "assets/Lilly App - Latest Products/blouses/rolled-up sleeves, Dolman sleeves, colorful/16462747860ba7fc90692981ac661768c36785ef53.jpeg",
+        "assets/Lilly App - Latest Products/blouses/rolled-up sleeves, Dolman sleeves, colorful/164627478454c3a60956262c51d59231eaf1f10f91.jpeg",
+        "assets/Lilly App - Latest Products/blouses/rolled-up sleeves, Dolman sleeves, colorful/16462747927583490d0f7db4f24d1a54d0623d5832.jpeg",
+        "assets/Lilly App - Latest Products/blouses/rolled-up sleeves, Dolman sleeves, colorful/164627478904553631426ecf2546cfc97655d008fa.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,9,10,11,12,14,15,16],
+      "product_key": "rolled-up sleeves, Dolman sleeves",
+      "matching_product": [1,2,3,4,5,6,7,8,9,10,11,12,14,15,16],
+      "color": ["Blue","Grey","Kashmiri","Orange"],
+      "price": "1200 LE",
+      "category": 1
+    },
+    {
+      "id": 14,
+      "title": "Square Neck Tie Back Ruffle Trim Crop Top, white",
+      "description": "Square Neck Tie Back Ruffle Trim Crop Top, white",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/Square Neck, Ruffle, Crop Top, white/1582793297a3c255b68595edfcdebef9e415c1f579.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Square Neck, Ruffle, Crop Top, white/158279329303df4662635ac8feda1cc4dc6d210d1d.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Square Neck, Ruffle, Crop Top, white/158279329976a6ede73894657c2e6dadab70acbf5a.jpeg",
+        "assets/Lilly App - Latest Products/blouses/Square Neck, Ruffle, Crop Top, white/15827932915664275cbbee6eae406db7727326724b.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","apple"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,9,10,11,12,13,15,16],
+      "product_key": "Square Neck, Ruffle, Crop Top, white",
+      "matching_product": [1,2,3,4,5,6,7,8,9,10,11,12,13,15,16],
+      "color": ["White"],
+      "price": "1350 LE",
+      "category": 1
+    },
+    {
+      "id": 15,
+      "title": "Relax Fit structured shirt Double bust Pocket Long Sleeve Twill Tunic Shirt",
+      "description": "Relax Fit structured shirt Double bust Pocket Long Sleeve Twill Tunic Shirt",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/structured shirt, Bust Pockets,Tunic/W3590AZ_22SP_BN233_01_01.jpg",
+        "assets/Lilly App - Latest Products/blouses/structured shirt, Bust Pockets,Tunic/W3590AZ_22SP_BN233_02_01.jpg",
+        "assets/Lilly App - Latest Products/blouses/structured shirt, Bust Pockets,Tunic/W3590AZ_22SP_BN233_04_01.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear","apple"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16],
+      "product_key": "structured shirt, Bust Pockets,Tunic",
+      "matching_product": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16],
+      "color": ["Coffee"],
+      "price": "1320 LE",
+      "category": 1
+    },
+    {
+      "id": 16,
+      "title": "butterfly Sleeves, Solid Women Red Top",
+      "description": "butterfly Sleeves, Solid Women Red Top",
+      "images": [
+        "assets/Lilly App - Latest Products/blouses/V-neck, Crop-top,flounce sleeve/1611630666dfb22119853cc3cf0d648cee197f6f28.jpeg",
+        "assets/Lilly App - Latest Products/blouses/V-neck, Crop-top,flounce sleeve/16116306635fac7ad00e6ef6c4033031922ecda960.jpeg",
+        "assets/Lilly App - Latest Products/blouses/V-neck, Crop-top,flounce sleeve/161163066003b062ebf4c1c36dbeaa441b229eb00f.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+      "product_key": "V-neck, Crop-top,flounce sleeve",
+      "matching_product": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+      "color": ["Black","Pink","Green","Purple"],
+      "price": "1450 LE",
+      "category": 1
+    },
+
+
+
+    {
+      "id": 17,
+      "title": "A-line Black Dress,  assymmetric hem",
+      "description": "A-line Black Dress,  assymmetric hem",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/A-line Dress,  assymmetric/l-adl-drs-43-s-elizy-original-imafwz2z68yz6m7u.jpeg",
+        "assets/Lilly App - Latest Products/dresses/A-line Dress,  assymmetric/l-adl-drs-43-s-elizy-original-imafwz2ztmrrd4ky.jpeg",
+        "assets/Lilly App - Latest Products/dresses/A-line Dress,  assymmetric/l-adl-drs-43-s-elizy-original-imafwz2zvrka9rw2.jpeg",
+        "assets/Lilly App - Latest Products/dresses/A-line Dress,  assymmetric/m-adl-drs-43-s-elizy-original-imafwz2zknmf3jar.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear","inverted triangle","apple"],
+      "relatedProducts": [18,19,20,21,22,23,24,25,26,27,28,29,30],
+      "product_key": "A-line Black Dress",
+      "matching_product": [18,19,20,21,22,23,24,25,26,27,28,29,30],
+      "color": ["Black"],
+      "price": "2020 LE",
+      "category": 2
+    },
+    {
+      "id": 18,
+      "title": "Assymmetric neckline dress with Side gathered details & long sleeve, front slit at the hem",
+      "description": "Assymmetric neckline dress with Side gathered details & long sleeve, front slit at the hem",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/Assymmetric neckline/0264031800_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Assymmetric neckline/0264031800_2_1_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Assymmetric neckline/0264031800_2_3_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","pear"],
+      "relatedProducts":[17,19,20,21,22,23,24,25,26,27,28,29,30],
+      "product_key": "Asymmetric neckline dress",
+      "matching_product": [17,19,20,21,22,23,24,25,26,27,28,29,30],
+      "color": ["Black"],
+      "price": "2220 LE",
+      "category": 2
+    },
+    {
+      "id": 19,
+      "title": "Batwing Sleeve Drawstring Waist Shirt Dress, green",
+      "description": "Batwing Sleeve Drawstring Waist Shirt Dress, green",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/Batwing Sleeve, Drawstring Waist, Shirt Dress/16401764058ea9085aa8a85a8bf8e550e4ff490be4.jpeg",
+        "assets/Lilly App - Latest Products/dresses/Batwing Sleeve, Drawstring Waist, Shirt Dress/16401764171c30a08430c4d4801b2faf780f37b6ab.jpeg",
+        "assets/Lilly App - Latest Products/dresses/Batwing Sleeve, Drawstring Waist, Shirt Dress/16401764171c30a08430c4d4801b2faf780f37b6ab.jpeg",
+        "assets/Lilly App - Latest Products/dresses/Batwing Sleeve, Drawstring Waist, Shirt Dress/16401764171c30a08430c4d4801b2faf780f37b6ab.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [17,18,20,21,22,23,24,25,26,27,28,29,30],
+      "product_key": "Drawstring Waist Shirt Dress green",
+      "matching_product": [17,18,20,21,22,23,24,25,26,27,28,29,30],
+      "color": ["Olive"],
+      "price": "1720 LE",
+      "category": 2
+    },
+    {
+      "id": 20,
+      "title": "bodycon dress, wrap neckline, long sleeves, purple",
+      "description": "bodycon dress, wrap neckline, long sleeves, purple",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/bodycon dress, wrap neckline/xs-1216-sheetal-associates-original-imag7zu4mx4qqmzx.jpeg",
+        "assets/Lilly App - Latest Products/dresses/bodycon dress, wrap neckline/xs-1216-sheetal-associates-original-imag7zu4ywtu8v6p.jpeg",
+        "assets/Lilly App - Latest Products/dresses/bodycon dress, wrap neckline/xs-1216-sheetal-associates-original-imag7zu4znzjnxsg.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","apple"],
+      "relatedProducts": [17,18,19,21,22,23,24,25,26,27,28,29,30],
+      "product_key": "Bodycon dress purple",
+      "matching_product": [17,18,19,21,22,23,24,25,26,27,28,29,30],
+      "color": ["Purple"],
+      "price": "1620 LE",
+      "category": 2
+    },
+    {
+      "id": 21,
+      "title": "Tied Backless Butterfly Sleeve Ruffle Hem Dress, burnt orange",
+      "description": "Tied Backless Butterfly Sleeve Ruffle Hem Dress, burnt orange",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/Butterfly Sleeve, Ruffle/1637205352fac75fea000288ddc4bed6aaf5ecc6f4.jpeg",
+        "assets/Lilly App - Latest Products/dresses/Butterfly Sleeve, Ruffle/1637205353b4d8473788e4f3561b97a912ecb4ba6a.jpeg",
+        "assets/Lilly App - Latest Products/dresses/Butterfly Sleeve, Ruffle/1637205357ff97392cd4e81e9ec33d5eef4f89e8cf.jpeg",
+        "assets/Lilly App - Latest Products/dresses/Butterfly Sleeve, Ruffle/163720535074d69610808b8593348f7258ee5c08ad.jpeg",
+        "assets/Lilly App - Latest Products/dresses/Butterfly Sleeve, Ruffle/16372053489046af2dfa7a58458355ecd74c1c8d24.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","pear","apple"],
+      "relatedProducts": [17,18,19,20,22,23,24,25,26,27,28,29,30],
+      "product_key": "Butterfly Sleeve, Ruffle",
+      "matching_product": [17,18,19,20,22,23,24,25,26,27,28,29,30],
+      "color": ["Orange"],
+      "price": "1420 LE",
+      "category": 2
+    },
+    {
+      "id": 22,
+      "title": "Embroidered bib front dress, with a round neckline and long sleeves with elastic trim",
+      "description": "Embroidered bib front dress, with a round neckline and long sleeves with elastic trim",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/Embroidered bib, round neck, waist elastic trim/6895281605_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Embroidered bib, round neck, waist elastic trim/6895281605_2_2_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Embroidered bib, round neck, waist elastic trim/6895281605_2_3_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Embroidered bib, round neck, waist elastic trim/6895281605_2_5_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle"],
+      "relatedProducts": [17,18,19,20,21,23,24,25,26,27,28,29,30],
+      "product_key": "Embroidered bib front dress",
+      "matching_product": [17,18,19,20,21,23,24,25,26,27,28,29,30],
+      "color": ["Black"],
+      "price": "1820 LE",
+      "category": 2
+    },
+    {
+      "id": 23,
+      "title": "Slimming Effect Ruffle Detail sleeve Dress, black",
+      "description": "Slimming Effect Ruffle Detail sleeve Dress, black",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/fitted dress, Ruffle/8c1355e9-16b1-4e47-bc06-1a15a06ec53e_quality90.jpg",
+        "assets/Lilly App - Latest Products/dresses/fitted dress, Ruffle/479d80c3-37c6-4b92-bf5c-8878188949da_quality90.jpg",
+        "assets/Lilly App - Latest Products/dresses/fitted dress, Ruffle/c5957168-d2a3-4e52-84e3-d88157d22fb7_quality90.jpg",
+        "assets/Lilly App - Latest Products/dresses/fitted dress, Ruffle/ee241b57-a5b1-40e5-96d8-cc41fdfad39a_size561x730.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear"],
+      "relatedProducts": [17,18,19,20,21,22,24,25,26,27,28,29,30],
+      "product_key": "fitted dress, Ruffle",
+      "matching_product": [17,18,19,20,21,22,24,25,26,27,28,29,30],
+      "color": ["Black"],
+      "price": "2600 LE",
+      "category": 2
+    },
+    {
+      "id": 24,
+      "title": "Solid Keyhole Back Ruffle Hem Button Detail Dress, long bishop sleeve, round neck, dark green",
+      "description": "Solid Keyhole Back Ruffle Hem Button Detail Dress, long bishop sleeve, round neck, dark green",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/flowy style, bishop sleeves, round neck/1633750013a953e3ae19868ff8da4b85b89dd5edb1.jpeg",
+        "assets/Lilly App - Latest Products/dresses/flowy style, bishop sleeves, round neck/16337500150aeba8b76b68acc3ec7abc9b6523fece.jpeg",
+        "assets/Lilly App - Latest Products/dresses/flowy style, bishop sleeves, round neck/1633750019972fbec3fd78e304b89297cbbf5d0f2e.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","inverted triangle","apple"],
+      "relatedProducts": [17,18,19,20,21,22,23,25,26,27,28,29,30],
+      "product_key": "flowy style, bishop sleeves, round neck",
+      "matching_product": [17,18,19,20,21,22,23,25,26,27,28,29,30],
+      "color": ["Green"],
+      "price": "2400 LE",
+      "category": 2
+    },
+    {
+      "id": 25,
+      "title": "Mini halter shift dress, black, sleeveless",
+      "description": "Mini halter shift dress, black, sleeveless",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/Mini halter, shift dress, sleeveless/1971172800_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Mini halter, shift dress, sleeveless/1971172800_2_1_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Mini halter, shift dress, sleeveless/1971172800_2_2_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Mini halter, shift dress, sleeveless/1971172800_6_1_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","inverted triangle","apple"],
+      "relatedProducts": [17,18,19,20,21,22,23,24,26,27,28,29,30],
+      "product_key": "Mini halter, shift dress, sleeveless",
+      "matching_product": [17,18,19,20,21,22,23,24,26,27,28,29,30],
+      "color": ["Black"],
+      "price": "2020 LE",
+      "category": 2
+    },
+    {
+      "id": 26,
+      "title": "Square Neck Puff Short Sleeve Dress,A-line black",
+      "description": "Square Neck Puff Short Sleeve Dress,A-line black",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/square neck, puff sleeves, A-line dress/1632626152dcaf97eb2ccb68896d8efdc3d324f72a.jpeg",
+        "assets/Lilly App - Latest Products/dresses/square neck, puff sleeves, A-line dress/1632626154a690c83c1ec50decf432f006e20e5033.jpeg",
+        "assets/Lilly App - Latest Products/dresses/square neck, puff sleeves, A-line dress/1632626156877be2c7e46455b413a33901953c1c99.jpeg",
+        "assets/Lilly App - Latest Products/dresses/square neck, puff sleeves, A-line dress/163262616961335028e83f075f1471ebb9bee89512.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [17,18,19,20,21,22,23,24,25,27,28,29,30],
+      "product_key": "square neck, puff sleeves, A-line dress",
+      "matching_product": [17,18,19,20,21,22,23,24,25,27,28,29,30],
+      "color": ["Black"],
+      "price": "2420 LE",
+      "category": 2
+    },
+    {
+      "id": 27,
+      "title": "Tunic midi dress with slot collar with tassel drawstrings, long raglan balloon sleeves with gathered shoulders",
+      "description": "Tunic midi dress with slot collar with tassel drawstrings, long raglan balloon sleeves with gathered shoulders",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/Tunic,V-neck, Raglan, belted waist dress/2298066505_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Tunic,V-neck, Raglan, belted waist dress/2298066505_2_1_1.jpg",
+        "assets/Lilly App - Latest Products/dresses/Tunic,V-neck, Raglan, belted waist dress/2298066505_2_3_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","inverted triangle","apple"],
+      "relatedProducts": [17,18,19,20,21,22,23,24,25,26,28,29,30],
+      "product_key": "Tunic,V-neck, Raglan, belted waist dress",
+      "matching_product": [17,18,19,20,21,22,23,24,25,26,28,29,30],
+      "color": ["Olive"],
+      "price": "2600 LE",
+      "category": 2
+    },
+    {
+      "id": 28,
+      "title": "V-neck wrap dress, long slit sleeves, red",
+      "description": "V-neck wrap dress, long slit sleeves, red",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/V-neck, wrap dress/m-red-wrap-dress-djin-original-imag923qnw4m7jmw.jpeg",
+        "assets/Lilly App - Latest Products/dresses/V-neck, wrap dress/m-wrap-dress-lunette-original-imagazyysb7bckrt.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [17,18,19,20,21,22,23,24,25,26,27,29,30],
+      "product_key": "V-neck, wrap dress",
+      "matching_product": [17,18,19,20,21,22,23,24,25,26,27,29,30],
+      "color": ["Burgundy"],
+      "price": "2800 LE",
+      "category": 2
+    },
+    {
+      "id": 29,
+      "title": "wrap dress v-neckline, floral print, CAYENNE DRESS IN CREAM BASE TULIP",
+      "description": "wrap dress v-neckline, floral print, CAYENNE DRESS IN CREAM BASE TULIP",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/wrap dress, V- neck, Floral, Tulip/Dancing-Leopard5538_4359f4be-055b-4e08-aae3-f1a355ffe95d_1200x_crop_center.jpg",
+        "assets/Lilly App - Latest Products/dresses/wrap dress, V- neck, Floral, Tulip/Dancing-Leopard5539_24dc314f-146c-4cfa-aff9-603194ab6d47_800x.jpg",
+        "assets/Lilly App - Latest Products/dresses/wrap dress, V- neck, Floral, Tulip/Dancing-Leopard5554_0c72eb72-3784-43c0-8979-58af3299cca7_1200x_crop_center.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [17,18,19,20,21,22,23,24,25,26,27,28,30],
+      "product_key": "wrap dress, V- neck, Floral, Tulip",
+      "matching_product": [17,18,19,20,21,22,23,24,25,26,27,28,30],
+      "color": ["White","Red"],
+      "price": "1120 LE",
+      "category": 2
+    },
+    {
+      "id": 30,
+      "title": "X-line wrap blue dress, flutter sleeves",
+      "description": "X-line wrap blue dress, flutter sleeves",
+      "images": [
+        "assets/Lilly App - Latest Products/dresses/X-line, wrap dress, flutter sleeves/m-adl-drs-22-s-elizy-original-imafwe6g4y2czn3r.jpeg",
+        "assets/Lilly App - Latest Products/dresses/X-line, wrap dress, flutter sleeves/m-adl-drs-22-s-elizy-original-imafwe6g5tzsegru.jpeg",
+        "assets/Lilly App - Latest Products/dresses/X-line, wrap dress, flutter sleeves/m-adl-drs-22-s-elizy-original-imafwe6gzethzhg4.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","apple"],
+      "relatedProducts": [17,18,19,20,21,22,23,24,25,26,27,28,29],
+      "product_key": "X-line, wrap dress, flutter sleeves",
+      "matching_product": [17,18,19,20,21,22,23,24,25,26,27,28,29],
+      "color": ["Blue"],
+      "price": "2000 LE",
+      "category": 2
+    },
+
+
+    {
+      "id": 31,
+      "title": "Beige open Front belted Cardigan",
+      "description": "Beige open Front belted Cardigan",
+      "images": [
+        "assets/Lilly App - Latest Products/jackets/Belted cardigan/images.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Belted cardigan/images (1).jpeg",
+        "assets/Lilly App - Latest Products/jackets/Belted cardigan/images (2).jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle"],
+      "relatedProducts": [32,33,34,35,36,37],
+      "product_key": "Belted cardigan",
+      "matching_product": [32,33,34,35,36,37],
+      "color": ["Beige"],
+      "price": "1900 LE",
+      "category": 3
+    },
+    {
+      "id": 32,
+      "title": "Regular Fit Crop Jean Jacket",
+      "description": "Regular Fit Crop Jean Jacket",
+      "images": [
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_01_06.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_02_06.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_03_07.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_04_07.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_05_06.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_06_06.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_07_05.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Cropped denim/X3838AZ_22SM_NM40_10_04.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear"],
+      "relatedProducts": [31,33,34,35,36,37],
+      "product_key": "Cropped denim",
+      "matching_product": [31,33,34,35,36,37],
+      "color": ["Baby blue"],
+      "price": "1100 LE",
+      "category": 3
+    },
+    {
+      "id": 33,
+      "title": "Lace Crochet Long Kimono In Sage Green",
+      "description": "Lace Crochet Long Kimono In Sage Green",
+      "images": [
+        "assets/Lilly App - Latest Products/jackets/Mid-thigh cardigan/kimono1_14.jpg",
+        "assets/Lilly App - Latest Products/jackets/Mid-thigh cardigan/kimono2_7.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear"],
+      "relatedProducts": [31,32,34,35,36,37],
+      "product_key": "Mid-thigh cardigan",
+      "matching_product": [31,32,34,35,36,37],
+      "color": ["Mint Green"],
+      "price": "2100 LE",
+      "category": 3
+    },
+    {
+      "id": 34,
+      "title": "Cardigan Sweater with Peplum Hem",
+      "description": "Cardigan Sweater with Peplum Hem",
+      "images": [
+        "assets/Lilly App - Latest Products/jackets/Pelbum jacket/6e953f2e-753b-49d0-a966-7bc317702b94.ce5e04da9346c4ba18e3a969df13c023.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Pelbum jacket/06ac479e-5f5a-4f52-af32-af518bb8f57f.cfd562e44f2731c203d07ab5af7aa3d8.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Pelbum jacket/9dd43ab2-be98-434d-9c50-1b9eb16d5966.9012a3562c0be12fbb5782ad4eb645d5.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Pelbum jacket/ba4ed5b2-53b9-4ef9-81ad-df08b4224a13.3f48f614f6d8f087b6fb710e544f9814.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle"],
+      "relatedProducts": [31,32,33,35,36,37],
+      "product_key": "Pelbum jacket",
+      "matching_product": [31,32,33,35,36,37],
+      "color": ["Blue"],
+      "price": "2100 LE",
+      "category": 3
+    },
+    {
+      "id": 35,
+      "title": "Chiffon Kimono Floral Print 3/4 Sleeve Cardigan Boho Beachwear Bikini Cover Up",
+      "description": "Chiffon Kimono Floral Print 3/4 Sleeve Cardigan Boho Beachwear Bikini Cover Up",
+      "images": [
+        "assets/Lilly App - Latest Products/jackets/Short cardigan/8fc0d646-6541-4588-8d5e-3181bc9f100d_1.acaa277c58368660b98ab9bc83d5c756.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Short cardigan/253d4ac5-dd4d-41e3-8aae-9e7a080f66b9_1.544a98c9f8f72b24f1895047632021a0.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Short cardigan/976ffc40-2419-4f7a-b3d6-aae6c9a16975_1.fee2b97c5ad99fc208f4f27c73166c5a.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Short cardigan/97171fb9-04a7-498a-86ab-6ac6e305d20a_1.da9bb7956ef8955954ff735ed6e938b2.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Short cardigan/b3fbe566-76fd-47dc-9082-b5b815fdffe3_1.c60d7d317bfa6a65a5521ec2ff37840f.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Short cardigan/ddd96b96-0466-4612-8c39-cbf2ca234452_1.e315b43821e7f96db9bca804bdca2c8b.jpeg",
+        "assets/Lilly App - Latest Products/jackets/Short cardigan/f4847c84-5373-48e3-8399-f4a4aa3eb6b4_1.f9e4526d2f0f357cc481f6f2fd37b429.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [31,32,33,34,36,37],
+      "product_key": "Short cardigan",
+      "matching_product": [31,32,33,34,36,37],
+      "color": ["Black","Red"],
+      "price": "1500 LE",
+      "category": 3
+    },
+    {
+      "id": 36,
+      "title": "Army Green waterfall collar self tie long coat",
+      "description": "Army Green waterfall collar self tie long coat",
+      "images": [
+        "assets/Lilly App - Latest Products/jackets/Waterfall jacket/1-zoom-desktop.jpg",
+        "assets/Lilly App - Latest Products/jackets/Waterfall jacket/20d6d845fe41ad185fc94268fc949f07.jpg",
+        "assets/Lilly App - Latest Products/jackets/Waterfall jacket/e23bbe553c391c69e667d6dbf319780b.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["inverted triangle","apple"],
+      "relatedProducts": [31,32,33,34,35,37],
+      "product_key": "Waterfall jacket",
+      "matching_product": [31,32,33,34,35,37],
+      "color": ["Olive"],
+      "price": "1050 LE",
+      "category": 3
+    },
+    {
+      "id": 37,
+      "title": "Light linen wrap cardigan Knitted summer sweater Loose fit sheer cardigan Knit wedding jacket Boho lace cardigan Lightweight cardigan",
+      "description": "Light linen wrap cardigan Knitted summer sweater Loose fit sheer cardigan Knit wedding jacket Boho lace cardigan Lightweight cardigan",
+      "images": [
+        "assets/Lilly App - Latest Products/jackets/Wrap cardigans/il_1588xN.573938825_bka5.jpg",
+        "assets/Lilly App - Latest Products/jackets/Wrap cardigans/il_1588xN.1636026142_j1nn.jpg",
+        "assets/Lilly App - Latest Products/jackets/Wrap cardigans/il_1588xN.1636026608_e2oc.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["inverted triangle"],
+      "relatedProducts": [31,32,33,34,35,36],
+      "product_key": "Wrap cardigans",
+      "matching_product": [31,32,33,34,35,36],
+      "color": ["Mint Green"],
+      "price": "1300 LE",
+      "category": 3
+    },
+
+
+    {
+      "id": 38,
+      "title": "Ankle Length Skinny Fit Push Up Jeans",
+      "description": "Ankle Length Skinny Fit Push Up Jeans",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/ankle-length cut, Skinny, Push Up/l_20202-0w8337z8-327_a.jpeg",
+        "assets/Lilly App - Latest Products/jeans/ankle-length cut, Skinny, Push Up/l_20202-0w8337z8-327_a1.jpeg",
+        "assets/Lilly App - Latest Products/jeans/ankle-length cut, Skinny, Push Up/l_20202-0w8337z8-327_a2.jpeg",
+        "assets/Lilly App - Latest Products/jeans/ankle-length cut, Skinny, Push Up/l_20202-0w8337z8-327_a3.jpeg",
+        "assets/Lilly App - Latest Products/jeans/ankle-length cut, Skinny, Push Up/l_20202-0w8337z8-327_a4.jpeg",
+        "assets/Lilly App - Latest Products/jeans/ankle-length cut, Skinny, Push Up/l_20202-0w8337z8-327_b.jpeg",
+        "assets/Lilly App - Latest Products/jeans/ankle-length cut, Skinny, Push Up/l_20202-0w8337z8-327_z.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","apple"],
+      "relatedProducts": [39,40,41,42,43,44,45,46,47,48,49],
+      "product_key": "ankle-length cut, Skinny, Push Up",
+      "matching_product": [39,40,41,42,43,44,45,46,47,48,49],
+      "color": ["Black"],
+      "price": "880 LE",
+      "category": 4
+    },
+    {
+      "id": 39,
+      "title": "Bootcut jeans-low-rise-denim blue",
+      "description": "Bootcut jeans-low-rise-denim blue",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/Boot-cut, low-rise/1437_3416_928_b.3010899.jpg",
+        "assets/Lilly App - Latest Products/jeans/Boot-cut, low-rise/1437_3416_928_f.3010896.jpg",
+        "assets/Lilly App - Latest Products/jeans/Boot-cut, low-rise/1437_3416_928_ob.3010893.jpg",
+        "assets/Lilly App - Latest Products/jeans/Boot-cut, low-rise/1437_3416_928_of.3010884.jpg",
+        "assets/Lilly App - Latest Products/jeans/Boot-cut, low-rise/1437_3416_928_os.3010890.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [38,40,41,42,43,44,45,46,47,48,49],
+      "product_key": "Boot-cut, low-rise",
+      "matching_product": [38,40,41,42,43,44,45,46,47,48,49],
+      "color": ["Blue"],
+      "price": "1900 LE",
+      "category": 4
+    },
+    {
+      "id": 40,
+      "title": "Bootcut High Waist Jeans-slim legs with wide, flared hems",
+      "description": "Bootcut High Waist Jeans-slim legs with wide, flared hems",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/Bootcut, high rise, flared/0e38cc0e9260e0a02ebac69f2810316b9ac747f1.jpg",
+        "assets/Lilly App - Latest Products/jeans/Bootcut, high rise, flared/21bce93d0e5dea9accd52627177a954c58491070.jpg",
+        "assets/Lilly App - Latest Products/jeans/Bootcut, high rise, flared/527ed8504165d2d30c1e9847c8ef9bb4ae6bf0a5.jpg",
+        "assets/Lilly App - Latest Products/jeans/Bootcut, high rise, flared/1294d6f91101110187cb0f3a0519bd4b9b16e106.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [38,39,41,42,43,44,45,46,47,48,49],
+      "product_key": "Bootcut, high rise, flared",
+      "matching_product": [38,39,41,42,43,44,45,46,47,48,49],
+      "color": ["Baby blue"],
+      "price": "1050 LE",
+      "category": 4
+    },
+    {
+      "id": 41,
+      "title": "Slim Flare Fit Basic Bell Leg Jeans",
+      "description": "Slim Flare Fit Basic Bell Leg Jeans",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/bootcut flare/W8850AZ_22SP_NM55_01_01.jpg",
+        "assets/Lilly App - Latest Products/jeans/bootcut flare/W8850AZ_22SP_NM55_03_01.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle","apple"],
+      "relatedProducts": [38,39,40,42,43,44,45,46,47,48,49],
+      "product_key": "bootcut flare",
+      "matching_product": [38,39,40,42,43,44,45,46,47,48,49],
+      "color": ["Grey"],
+      "price": "900 LE",
+      "category": 4
+    },
+    {
+      "id": 42,
+      "title": "Ripped, Boyfriend jeans, light blue, mid- rise ",
+      "description": "Ripped, Boyfriend jeans, light blue, mid- rise ",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/Boyfriend/Empyre-Easton-Distressed-Light-Vintage-Wash-Boyfriend-Jeans-_286778-alt1-US.jpeg",
+        "assets/Lilly App - Latest Products/jeans/Boyfriend/Empyre-Easton-Distressed-Light-Vintage-Wash-Boyfriend-Jeans-_286778-alt5-US.jpg",
+        "assets/Lilly App - Latest Products/jeans/Boyfriend/Empyre-Easton-Distressed-Light-Vintage-Wash-Boyfriend-Jeans-_286778-front.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle","apple"],
+      "relatedProducts": [38,39,40,41,43,44,45,46,47,48,49],
+      "product_key": "Boyfriend",
+      "matching_product": [38,39,40,41,43,44,45,46,47,48,49],
+      "color": ["Baby blue"],
+      "price": "1850 LE",
+      "category": 4
+    },
+    {
+      "id": 43,
+      "title": "Blue Mom Fit High Waist Evening Jeans",
+      "description": "Blue Mom Fit High Waist Evening Jeans",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit/X1094AZ_22SP_NM28_01_01.jpg",
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit/X1094AZ_22SP_NM28_02_01.jpg",
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit/X1094AZ_22SP_NM28_05_01.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear","apple"],
+      "relatedProducts": [38,39,40,41,42,44,45,46,47,48,49],
+      "product_key": "high rise, Mom Fit",
+      "matching_product": [38,39,40,41,42,44,45,46,47,48,49],
+      "color": ["Blue"],
+      "price": "1580 LE",
+      "category": 4
+    },
+    {
+      "id": 44,
+      "title": "High Waist Mom Fit Pocket Detailed Rodeo Women's Jean Trousers - cotton denim fabric",
+      "description": "High Waist Mom Fit Pocket Detailed Rodeo Women's Jean Trousers - cotton denim fabric",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit, Pocket Detailed/34f569c7-1af9-4e59-a098-659c90b64433_quality90.jpg",
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit, Pocket Detailed/b02f4223-1a1c-4f30-8ef9-1f03025bed73_quality90.jpg",
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit, Pocket Detailed/bbeef99c-3bac-4f66-bd6f-b2f5590caf0c_quality90.jpg",
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit, Pocket Detailed/c2a0f82d-4a7d-4030-83de-dba1d78d75a8_quality90.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [38,39,40,41,42,43,45,46,47,48,49],
+      "product_key": "high rise, Mom Fit, Pocket Detailed",
+      "matching_product": [38,39,40,41,42,43,45,46,47,48,49],
+      "color": ["Blue"],
+      "price": "1400 LE",
+      "category": 4
+    },
+    {
+      "id": 45,
+      "title": "High Waist Mom Fit Rodeo Jean Trousers For Women With Pocket Detail- khaki- 5 pockets",
+      "description": "High Waist Mom Fit Rodeo Jean Trousers For Women With Pocket Detail- khaki- 5 pockets",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit, Pocket Detailed, khaki/46e63712.jpg",
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit, Pocket Detailed, khaki/87c34105.jpg",
+        "assets/Lilly App - Latest Products/jeans/high rise, Mom Fit, Pocket Detailed, khaki/d17a48e6.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [38,39,40,41,42,43,44,46,47,48,49],
+      "product_key": "high rise, Mom Fit, Pocket Detailed, khaki",
+      "matching_product": [38,39,40,41,42,43,44,46,47,48,49],
+      "color": ["Olive"],
+      "price": "1155 LE",
+      "category": 4
+    },
+    {
+      "id": 46,
+      "title": "Skinny Regular Ankle Jeans-superstretch denim with worn details- Regular waist-blue",
+      "description": "Skinny Regular Ankle Jeans-superstretch denim with worn details- Regular waist-blue",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/Skinny, mid-rise, ankle-length cut/a7082a05f354ee4954e6966fabc79a7b984f49fe.jpg",
+        "assets/Lilly App - Latest Products/jeans/Skinny, mid-rise, ankle-length cut/f58d18b08778e45884b29d454086d379e16bf053.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","apple"],
+      "relatedProducts": [38,39,40,41,42,43,44,45,47,48,49],
+      "product_key": "Skinny, mid-rise, ankle-length cut",
+      "matching_product": [38,39,40,41,42,43,44,45,47,48,49],
+      "color": ["Blue"],
+      "price": "1360 LE",
+      "category": 4
+    },
+    {
+      "id": 47,
+      "title": "Slim Fit High Waist Ankle Length Jeans - grey",
+      "description": "Slim Fit High Waist Ankle Length Jeans - grey",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/slim, high rise, ankle-length cut/W8851AZ_22SP_NM55_02_01.jpg",
+        "assets/Lilly App - Latest Products/jeans/slim, high rise, ankle-length cut/W8851AZ_22SP_NM55_03_01.jpg",
+        "assets/Lilly App - Latest Products/jeans/slim, high rise, ankle-length cut/W8851AZ_22SP_NM55_06_01.jpg",
+        "assets/Lilly App - Latest Products/jeans/slim, high rise, ankle-length cut/W8851AZ_22SP_NM55_07_01.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","apple"],
+      "relatedProducts": [38,39,40,41,42,43,44,45,46,48,49],
+      "product_key": "slim, high rise, ankle-length cut",
+      "matching_product": [38,39,40,41,42,43,44,45,46,48,49],
+      "color": ["Grey"],
+      "price": "500 LE",
+      "category": 4
+    },
+    {
+      "id": 48,
+      "title": "BASIC Slim Fit Straight Pocket Detailed Bell Bottom Women's Jean Trousers- DARK GREY WASH- stretch - 5 pockets",
+      "description": "BASIC Slim Fit Straight Pocket Detailed Bell Bottom Women's Jean Trousers- DARK GREY WASH- stretch - 5 pockets",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/slim, straight/3f64904d-8bd3-4176-987b-c9166fe8f17d_quality90.jpg",
+        "assets/Lilly App - Latest Products/jeans/slim, straight/7a834034-d6a4-42e1-afe3-8a6ac364031a_quality90.jpg",
+        "assets/Lilly App - Latest Products/jeans/slim, straight/af54052b-e7f7-446e-b900-3519d2e93499_quality90.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","apple"],
+      "relatedProducts": [38,39,40,41,42,43,44,45,46,47,49],
+      "product_key": "slim, straight",
+      "matching_product": [38,39,40,41,42,43,44,45,46,47,49],
+      "color": ["Black"],
+      "price": "1200 LE",
+      "category": 4
+    },
+    {
+      "id": 49,
+      "title": "Casual wide leg jeans",
+      "description": "Casual wide leg jeans",
+      "images": [
+        "assets/Lilly App - Latest Products/jeans/wide/71KYkhoTThL._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/jeans/wide/71yL9obm5kL._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/jeans/wide/81HgCp04ZkL._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/jeans/wide/91awuqYZRwL._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/jeans/wide/91JzcQzQhRL._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/jeans/wide/8112wkuz9eL._AC_SY741_.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","inverted triangle","apple"],
+      "relatedProducts": [38,39,40,41,42,43,44,45,46,47,48],
+      "product_key": "wide",
+      "matching_product": [38,39,40,41,42,43,44,45,46,47,48],
+      "color": ["Blue"],
+      "price": "1060 LE",
+      "category": 4
+    },
+
+
+
+    {
+      "id": 50,
+      "title": "Batwing Sleeve Surplice Neck Textured Belted Jumpsuit",
+      "description": "Batwing Sleeve Surplice Neck Textured Belted Jumpsuit",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/Batwing, wrap, belted jumpsuit/1640772046e6cc6040091b452a4b4eabf93c6c3146.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Batwing, wrap, belted jumpsuit/1640772058bdacbe4eaab1d0bc730160a0f7d79d01.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Batwing, wrap, belted jumpsuit/16407720509c5203fa20463d0d71d913558103fde4.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Batwing, wrap, belted jumpsuit/164077205323821cb35f8737a27c750b633b04a7ac.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [51,52,53,54,55,56,57,58,59,101],
+      "product_key": "Batwing, wrap, belted jumpsuit",
+      "matching_product": [51,52,53,54,55,56,57,58,59,101],
+      "color": ["Kashmiri"],
+      "price": "1500 LE",
+      "category": 5
+    },
+    {
+      "id": 51,
+      "title": "Button Front, Bishop long, Pleated Jumpsuit, dusty pink",
+      "description": "Button Front, Bishop long, Pleated Jumpsuit, dusty pink",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/Button Front, Bishop, Pleated flare/1619324137e341612e8b18a24e998dee6917f756b6.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Button Front, Bishop, Pleated flare/1619324143a9b07c69f9407f5182b9227bb3fa2de8.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Button Front, Bishop, Pleated flare/16193241402c99d2267006c088312e3543d1c52f37.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Button Front, Bishop, Pleated flare/16193241482af32f25e9fd197290d5b50fa9ef0283.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","inverted triangle","apple"],
+      "relatedProducts": [50,52,53,54,55,56,57,58,59,101],
+      "product_key": "Button Front, Bishop, Pleated flare",
+      "matching_product": [50,52,53,54,55,56,57,58,59,101],
+      "color": ["Kashmiri"],
+      "price": "1100 LE",
+      "category": 5
+    },
+    {
+      "id": 52,
+      "title": "Roll Tab Sleeve Flap Pocket Drawstring Waist Jumpsuit",
+      "description": "Roll Tab Sleeve Flap Pocket Drawstring Waist Jumpsuit",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/button front, Bust Pockets, drawstring jumpsuit/1641635589f997daa05f58e7e9b45b69f2d6066701.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/button front, Bust Pockets, drawstring jumpsuit/1641635592a0d69af1333315503bf14166dbd0ba0c.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/button front, Bust Pockets, drawstring jumpsuit/16416355772f96c823daefe51195ff900248ba64f8.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/button front, Bust Pockets, drawstring jumpsuit/164163557949c0113129b96d36668e63b725dda574.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear"],
+      "relatedProducts": [50,51,53,54,55,56,57,58,59,101],
+      "product_key": "button front, Bust Pockets, drawstring jumpsuit",
+      "matching_product": [50,51,53,54,55,56,57,58,59,101],
+      "color": ["Orange"],
+      "price": "1700 LE",
+      "category": 5
+    },
+    {
+      "id": 53,
+      "title": "Solid Zipper Back Culotte, sleeveless, round neck, high waist Jumpsuit, coral pink",
+      "description": "Solid Zipper Back Culotte, sleeveless, round neck, high waist Jumpsuit, coral pink",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/Culottes, sleeveless, Scoop neck, high rise/1640776300c253087e64045b47ca7b66846427a0b0.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Culottes, sleeveless, Scoop neck, high rise/16407762979b94c97712329dea82eff64627d18e37.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Culottes, sleeveless, Scoop neck, high rise/16407762998fc444477c5b04daefa5e603a9cb7f08.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Culottes, sleeveless, Scoop neck, high rise/16407763054f01481453b44b3de53891e48d88e733.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Culottes, sleeveless, Scoop neck, high rise/16407763079d3bdfe6636087799b17d95efd13ed86.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Culottes, sleeveless, Scoop neck, high rise/164077630296910086d33a03c40c67e5dd311782ea.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [50,51,52,54,55,56,57,58,59,101],
+      "product_key": "Culottes, sleeveless, Scoop neck, high rise",
+      "matching_product": [50,51,52,54,55,56,57,58,59,101],
+      "color": ["Pink"],
+      "price": "1200 LE",
+      "category": 5
+    },
+    {
+      "id": 54,
+      "title": "Deep V Neck, Split Sleeve,fitted Jumpsuit, Cape sleeves, burgundy",
+      "description": "Deep V Neck, Split Sleeve,fitted Jumpsuit, Cape sleeves, burgundy",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/Deep V-neck, straight jumpsuit, Cape sleeves/1637220958b2625473c7c8f7d216dfdf3bf22fb0db.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Deep V-neck, straight jumpsuit, Cape sleeves/16372209382fb223875b05f23e1d1d1a61812358bb.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Deep V-neck, straight jumpsuit, Cape sleeves/16372209480ba0cad677eac477e9831d19a164e352.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Deep V-neck, straight jumpsuit, Cape sleeves/16372209526b365727962943566389af35caa3c96a.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Deep V-neck, straight jumpsuit, Cape sleeves/163722094537fcd0f474b4c4a4acf2898ca38b375a.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","inverted triangle"],
+      "relatedProducts": [50,51,52,53,55,56,57,58,59,101],
+      "product_key": "Deep V-neck, straight jumpsuit, Cape sleeves",
+      "matching_product": [50,51,52,53,55,56,57,58,59,101],
+      "color": ["Burgundy"],
+      "price": "1500 LE",
+      "category": 5
+    },
+    {
+      "id": 55,
+      "title": "Halterneck Scallop Trim, Belted high waist, sleeveless Jumpsuit",
+      "description": "Halterneck Scallop Trim, Belted high waist, sleeveless Jumpsuit",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/halter, belted jumpsuit, high rise, sleeveless/1636436025c27556f7375a3d293595983ec28da5c5.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/halter, belted jumpsuit, high rise, sleeveless/163643601463baa8f0db4e593f0b01680bff14574d.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/halter, belted jumpsuit, high rise, sleeveless/163643602276daa52e3193a4005857d727146a9d70.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/halter, belted jumpsuit, high rise, sleeveless/163643601112965abe6e9158924b690ac0165d78ff.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/halter, belted jumpsuit, high rise, sleeveless/163643602013566a484bd974ee41244f262297a1b0.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/halter, belted jumpsuit, high rise, sleeveless/16364360189914145bf588dc02bcce3facf3644515.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle"],
+      "relatedProducts": [50,51,52,53,54,56,57,58,59,101],
+      "product_key": "halter, belted jumpsuit, high rise, sleeveless",
+      "matching_product": [50,51,52,53,54,56,57,58,59,101],
+      "color": ["Black"],
+      "price": "1600 LE",
+      "category": 5
+    },
+
+    {
+      "id": 101,
+      "title": "Shoulder Pads Belted Wide Leg Jumpsuit, round neck, long sleeve, black",
+      "description": "Shoulder Pads Belted Wide Leg Jumpsuit, round neck, long sleeve, black",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/hip & shoulder volume, belted jumpsuit/1626321456fcda27087f591a2ec37f1c9cf50ef747.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/hip & shoulder volume, belted jumpsuit/1626321458ffba3169effaf690826665f82c064789.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/hip & shoulder volume, belted jumpsuit/1626321462da80f3c31678901781c66a0a9b62fe26.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/hip & shoulder volume, belted jumpsuit/16263214608f4aa3d3e98d2778bc7f3332efc0f899.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/hip & shoulder volume, belted jumpsuit/16263214664ed8d6ec5fde121d3fc449af381229a0.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","apple"],
+      "relatedProducts": [50,51,52,53,54,55,56,57,58,59],
+      "product_key": "halter, belted jumpsuit, high rise, sleeveless",
+      "matching_product": [50,51,52,53,54,55,56,57,58,59],
+      "color": ["Black"],
+      "price": "1760 LE",
+      "category": 5
+    },
+
+    {
+      "id": 56,
+      "title": "Off Shoulder Layered Ruffle Detail Palazzo Jumpsuit",
+      "description": "Off Shoulder Layered Ruffle Detail Palazzo Jumpsuit",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/off shoulder, Layered Ruffle Detail/1618289078cd8c7d6cba64d861e6fb15cca33fd92c.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/off shoulder, Layered Ruffle Detail/1618289088ec29623da2610f7a44c68d8fba6bd553.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/off shoulder, Layered Ruffle Detail/16182890814acc45930a580e62b25b9c09ca13bd17.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/off shoulder, Layered Ruffle Detail/16182890856f0e2389562672812d851c6851649c1f.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/off shoulder, Layered Ruffle Detail/16182890830840565ce59cc718a46ea1e838a77afd.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","pear"],
+      "relatedProducts": [50,51,52,53,54,55,57,58,59,101],
+      "product_key": "off shoulder, Layered Ruffle Detail",
+      "matching_product": [50,51,52,53,54,55,57,58,59,101],
+      "color": ["Baby blue"],
+      "price": "1000 LE",
+      "category": 5
+    },
+    {
+      "id": 57,
+      "title": "Ruffled floral jumpsuit, v neckline with tie detail and long sleeves. Elastic waist. Ruffled trims",
+      "description": "Ruffled floral jumpsuit, v neckline with tie detail and long sleeves. Elastic waist. Ruffled trims",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/Ruffled, hip & shoulder volume, Elastic waist/9878083330_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/jumpsuits/Ruffled, hip & shoulder volume, Elastic waist/9878083330_2_1_1.jpg",
+        "assets/Lilly App - Latest Products/jumpsuits/Ruffled, hip & shoulder volume, Elastic waist/9878083330_2_3_1.jpg",
+        "assets/Lilly App - Latest Products/jumpsuits/Ruffled, hip & shoulder volume, Elastic waist/9878083330_2_5_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass"],
+      "relatedProducts": [50,51,52,53,54,55,56,58,59,101],
+      "product_key": "Ruffled, hip & shoulder volume, Elastic waist",
+      "matching_product": [50,51,52,53,54,55,56,58,59,101],
+      "color": ["Blue","white"],
+      "price": "1200 LE",
+      "category": 5
+    },
+    {
+      "id": 58,
+      "title": "Scoop neck, Split Sleeve Wide Leg Belted High waist Jumpsuit, dusty pink, Princess cut",
+      "description": "Scoop neck, Split Sleeve Wide Leg Belted High waist Jumpsuit, dusty pink, Princess cut",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/Scoop neck, Wide Leg, Princess cut waist/1640051399ff9e10e1977ff0c1df372e77832d9add.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Scoop neck, Wide Leg, Princess cut waist/16400514185e9227ec339548c60dc205b8ad28809b.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Scoop neck, Wide Leg, Princess cut waist/1640051408441ecd7264027727a227b14347edff44.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Scoop neck, Wide Leg, Princess cut waist/1640051412289bf52aaf4e36a63c177f96e006400f.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Scoop neck, Wide Leg, Princess cut waist/1640051416169e348bf620d3ac43ff3aff1748efee.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","inverted triangle","apple"],
+      "relatedProducts": [50,51,52,53,54,55,56,57,59,101],
+      "product_key": "Scoop neck, Wide Leg, Princess cut waist",
+      "matching_product": [50,51,52,53,54,55,56,57,59,101],
+      "color": ["Kashmiri"],
+      "price": "1800 LE",
+      "category": 5
+    },
+    {
+      "id": 59,
+      "title": "Contrast Lace V-neck Scallop Trim, sleeveless, high waist Jumpsuit, army green",
+      "description": "Contrast Lace V-neck Scallop Trim, sleeveless, high waist Jumpsuit, army green",
+      "images": [
+        "assets/Lilly App - Latest Products/jumpsuits/Top emblishment, V-neck, sleeveless, high rise/1627530871d832610db7a53ff4256a229debd36c3a.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Top emblishment, V-neck, sleeveless, high rise/1627530876b7d6abd19778c88adf2e9f6ac00e6d93.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Top emblishment, V-neck, sleeveless, high rise/1627530869890ad59b8eb62acda6d504f08eece627.jpeg",
+        "assets/Lilly App - Latest Products/jumpsuits/Top emblishment, V-neck, sleeveless, high rise/1627530872434bff93bd42c35a094b572a9349cd6e.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear","inverted triangle","apple"],
+      "relatedProducts": [50,51,52,53,54,55,56,57,58,101],
+      "product_key": "Top emblishment, V-neck, sleeveless, high rise",
+      "matching_product": [50,51,52,53,54,55,56,57,58,101],
+      "color": ["Green"],
+      "price": "2200 LE",
+      "category": 5
+    },
+
+
+    {
+      "id": 60,
+      "title": "Striped Print Belted Straight Leg high waist Shorts",
+      "description": "Striped Print Belted Straight Leg high waist Shorts",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Belted shorts/16399737791ae228ae7fd372f687a97e0b1eee89a9.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Belted shorts/16399737939f67f0db4b0aa978e8ab5c556201c03e.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Belted shorts/16399737756467dfe1e952c152e70a040205c83933.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Belted shorts/163997378629067a8d39a0775fb2509914b6b2dacd.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass"],
+      "relatedProducts": [61,62,63,64,65,66,67,68,69,70,71],
+      "product_key": "Belted shorts",
+      "matching_product": [61,62,63,64,65,66,67,68,69,70,71],
+      "color": ["Black", "White"],
+      "price": "500 LE",
+      "category": 6
+    },
+    {
+      "id": 61,
+      "title": "High-rise flared cotton shorts, side slit pockets, self-tie belt",
+      "description": "High-rise flared cotton shorts, side slit pockets, self-tie belt",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Flared leg shorts/P00746430.jpg",
+        "assets/Lilly App - Latest Products/shorts/Flared leg shorts/P00746430_b1.jpg",
+        "assets/Lilly App - Latest Products/shorts/Flared leg shorts/P00746430_b2.jpg",
+        "assets/Lilly App - Latest Products/shorts/Flared leg shorts/P00746430_d1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": [],
+      "relatedProducts": [60,62,63,64,65,66,67,68,69,70,71],
+      "product_key": "Flared leg shorts",
+      "matching_product": [60,62,63,64,65,66,67,68,69,70,71],
+      "color": ["Pink"],
+      "price": "600 LE",
+      "category": 6
+    },
+    {
+      "id": 62,
+      "title": "High Waisted Scallop Trim loose Zip Fly Shorts, white",
+      "description": "High Waisted Scallop Trim loose Zip Fly Shorts, white",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/high-waist shorts/1642739512da586c74707f16f877e717ef6ce2f459.jpeg",
+        "assets/Lilly App - Latest Products/shorts/high-waist shorts/1642739514c18cd09009141d5c213762f2822ef616.jpeg",
+        "assets/Lilly App - Latest Products/shorts/high-waist shorts/16427395187dde41b601a3113d1fffb7dd1bf7c4ec.jpeg",
+        "assets/Lilly App - Latest Products/shorts/high-waist shorts/1642739520782c952cfa498b468e24f8b9f844a87a.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear","apple"],
+      "relatedProducts": [60,61,63,64,65,66,67,68,69,70,71],
+      "product_key": "high-waist shorts",
+      "matching_product": [60,61,63,64,65,66,67,68,69,70,71],
+      "color": ["White"],
+      "price": "550 LE",
+      "category": 6
+    },
+    {
+      "id": 63,
+      "title": "Ditsy Floral Shirred loose Shorts, blue & white, chiffon",
+      "description": "Ditsy Floral Shirred loose Shorts, blue & white, chiffon",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/loose Shorts/1645669320f29ad15b0f9c13b4f7fb697ba279724d.jpeg",
+        "assets/Lilly App - Latest Products/shorts/loose Shorts/1645669325a5ec03800604b000ab022163bdcfa279.jpeg",
+        "assets/Lilly App - Latest Products/shorts/loose Shorts/1645669316069a2ab64a39cba3de2bb497a61b1332.jpeg",
+        "assets/Lilly App - Latest Products/shorts/loose Shorts/16456693233864ad5bd89c451edca980571a4d0d70.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [60,61,62,64,65,66,67,68,69,70,71],
+      "product_key": "loose Shorts",
+      "matching_product": [60,61,62,64,65,66,67,68,69,70,71],
+      "color": ["Blue","White"],
+      "price": "800 LE",
+      "category": 6
+    },
+    {
+      "id": 64,
+      "title": "High Waist Plicated Detail Shorts, dark green, wide leg",
+      "description": "High Waist Plicated Detail Shorts, dark green, wide leg",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Nipped waist, wide leg/1647591924e11bbbde2f0a26da79007ca0f373232c.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Nipped waist, wide leg/1647591920390cd78b386aeb8b8e4b0f762b0e69e7.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Nipped waist, wide leg/164759193353163eb4d3daaa86409871eddd6edd0f.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear","inverted triangle","apple"],
+      "relatedProducts": [60,61,62,63,65,66,67,68,69,70,71],
+      "product_key": "Nipped waist, wide leg",
+      "matching_product": [60,61,62,63,65,66,67,68,69,70,71],
+      "color": ["Olive"],
+      "price": "800 LE",
+      "category": 6
+    },
+    {
+      "id": 65,
+      "title": "Tropical Print Ruffle Hem Belted Shorts",
+      "description": "Tropical Print Ruffle Hem Belted Shorts",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Patterned shorts/1645768371dcfaa7e22e4d3fda1769a2b2df26aad0.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Patterned shorts/1645768374f36c70a4ed114d5721df0c1261c4dd26.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Patterned shorts/1645768376a09ccb878d247b2da9a3488ae2808217.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Patterned shorts/164576840510a7beb03f71ce2373da79fbfc01c364.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Patterned shorts/1645768388932ee3105c91e9d882754a70cd763f69.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle"],
+      "relatedProducts": [60,61,62,63,64,66,67,68,69,70,71],
+      "product_key": "Patterned shorts",
+      "matching_product": [60,61,62,63,64,66,67,68,69,70,71],
+      "color": ["Black","Beige","Olive"],
+      "price": "900 LE",
+      "category": 6
+    },
+    {
+      "id": 66,
+      "title": "Fold Pleated Solid Shorts, burgundy",
+      "description": "Fold Pleated Solid Shorts, burgundy",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Pleated shorts/1646203394c4cfa0746c182102515d35b271ca48ca.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Pleated shorts/16462033922778b17a3b2afa6bd1f04cdde65a3cc9.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Pleated shorts/16462033999461b3d3129d58ce50a8514ceede036d.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["inverted triangle"],
+      "relatedProducts": [60,61,62,63,64,65,67,68,69,70,71],
+      "product_key": "Pleated shorts",
+      "matching_product": [60,61,62,63,64,65,67,68,69,70,71],
+      "color": ["Burgundy"],
+      "price": "760 LE",
+      "category": 6
+    },
+    {
+      "id": 67,
+      "title": "High Waist Flap Detail Shorts, straight leg, camel",
+      "description": "High Waist Flap Detail Shorts, straight leg, camel",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Pocket Detailed shorts, straight/1649243346b370d1e12ac6b05c7f66815cfec19c52.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Pocket Detailed shorts, straight/1649243351e08d721c458cc5c616b96bf4f5e972bb.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Pocket Detailed shorts, straight/1649243353a266eac2c2e70e62e2518f31da286ea3.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Pocket Detailed shorts, straight/16492433497b64d8dae817f3625300fa03ba549d37.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Pocket Detailed shorts, straight/1649243355138cf843f328e951593f3b72ef5ccef9.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","inverted triangle"],
+      "relatedProducts": [60,61,62,63,64,65,66,68,69,70,71],
+      "product_key": "Pocket Detailed shorts, straight",
+      "matching_product": [60,61,62,63,64,65,66,68,69,70,71],
+      "color": ["Beige"],
+      "price": "850 LE",
+      "category": 6
+    },
+    {
+      "id": 68,
+      "title": "Solid Paper Bag Waist Belted Shorts, army green, regular fit",
+      "description": "Solid Paper Bag Waist Belted Shorts, army green, regular fit",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/structured short/1614060939f502014f8b91946186a3b19e37c8bb59.jpeg",
+        "assets/Lilly App - Latest Products/shorts/structured short/1614060944de3c84c50286139a4a2e142dc45d81f9.jpeg",
+        "assets/Lilly App - Latest Products/shorts/structured short/1614060950f8a3ea2b3dda2bd42400002da06a7a5c.jpeg",
+        "assets/Lilly App - Latest Products/shorts/structured short/16140609413b645dbd71dc34b11d7d25b8300a974d.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","inverted triangle"],
+      "relatedProducts": [60,61,62,63,64,65,66,67,69,70,71],
+      "product_key": "structured short",
+      "matching_product": [60,61,62,63,64,65,66,67,69,70,71],
+      "color": ["Olive"],
+      "price": "1000 LE",
+      "category": 6
+    },
+    {
+      "id": 69,
+      "title": "High-waist Bermuda shorts with golden buttons",
+      "description": "High-waist Bermuda shorts with golden buttons",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Tapered shorts/1608025251_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/shorts/Tapered shorts/1608025251_2_2_1.jpg",
+        "assets/Lilly App - Latest Products/shorts/Tapered shorts/1608025251_2_3_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [60,61,62,63,64,65,66,67,68,70,71],
+      "product_key": "Tapered shorts",
+      "matching_product": [60,61,62,63,64,65,66,67,68,70,71],
+      "color": ["White"],
+      "price": "800 LE",
+      "category": 6
+    },
+    {
+      "id": 70,
+      "title": "turn up Hem high Paperbag Waist Shorts, dusty pink",
+      "description": "turn up Hem high Paperbag Waist Shorts, dusty pink",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Turn-up shorts/164013840045d064ec80c8b0797777853b4436ae8e.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Turn-up shorts/1640138409198a036cb6783a748737fd5a8c5d9d5b.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Turn-up shorts/1640138419346e9f958602d67376973800fa5dd21d.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Turn-up shorts/1640138423348f9b8bcf70c2711079ba5b7a346408.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle"],
+      "relatedProducts": [60,61,62,63,64,65,66,67,68,69,71],
+      "product_key": "Turn-up shorts",
+      "matching_product": [60,61,62,63,64,65,66,67,68,69,71],
+      "color": ["Kashmiri"],
+      "price": "650 LE",
+      "category": 6
+    },
+    {
+      "id": 71,
+      "title": "Lace Trim Wide Leg Shorts, black, high-waist, black, velvet",
+      "description": "Lace Trim Wide Leg Shorts, black, high-waist, black, velvet",
+      "images": [
+        "assets/Lilly App - Latest Products/shorts/Wide Leg Shorts/1641782085d474cb9ceed1ea34393d8c080e2d045f.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Wide Leg Shorts/1641782093c4b8f22a9c08a3a559732b440cbbc004.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Wide Leg Shorts/1641782096d5eb6e7bf6f38f9f1503cc6fdd307940.jpeg",
+        "assets/Lilly App - Latest Products/shorts/Wide Leg Shorts/16417820987ce662827e462c45c57a1b02686d5632.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear","inverted triangle","apple"],
+      "relatedProducts": [60,61,62,63,64,65,66,67,68,69,70],
+      "product_key": "Wide Leg Shorts",
+      "matching_product": [60,61,62,63,64,65,66,67,68,69,70],
+      "color": ["Black"],
+      "price": "950 LE",
+      "category": 6
+    },
+
+
+    {
+      "id": 72,
+      "title": "Assymetric Skirt with cascading hem, jersey, blue",
+      "description": "Assymetric Skirt with cascading hem, jersey, blue",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/assymetric skirt/20221015_AMPM_1168-1_2048x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/assymetric skirt/20221015_AMPM_1170_2048x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/assymetric skirt/20221015_AMPM_1174_2048x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/assymetric skirt/20221015_AMPM_1181_2048x.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["apple"],
+      "relatedProducts": [73,74,75,76,77,78,79,80,81,82,83,84,85,86,87],
+      "product_key": "assymetric skirt",
+      "matching_product": [73,74,75,76,77,78,79,80,81,82,83,84,85,86,87],
+      "color": ["Blue"],
+      "price": "550 LE",
+      "category": 7
+    },
+    {
+      "id": 73,
+      "title": "Bow Waist binding skirt, Beige, front slit",
+      "description": "Bow Waist binding skirt, Beige, front slit",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Bow Waist, Tapered skirt/40f84ec8-c7bd-43b8-8223-2220796ca2ca_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/Bow Waist, Tapered skirt/a6a58771-27d7-4be4-b79e-bee44b0c0b03_size561x730.jpg",
+        "assets/Lilly App - Latest Products/skirts/Bow Waist, Tapered skirt/e2f3461a-f9f4-499e-a88e-1e7de80c02ec_quality90.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [72,74,75,76,77,78,79,80,81,82,83,84,85,86,87],
+      "product_key": "Bow Waist, Tapered skirt",
+      "matching_product": [72,74,75,76,77,78,79,80,81,82,83,84,85,86,87],
+      "color": ["Beige"],
+      "price": "650 LE",
+      "category": 7
+    },
+    {
+      "id": 74,
+      "title": "woven balloon skirt with texture, black",
+      "description": "woven balloon skirt with texture, black",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Box pleated skirt/1642737133aa1a04619a8e919ee5e7d4843969c271.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Box pleated skirt/1642737134dcad5688dd41f42dcdf114059f5ff746.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Box pleated skirt/16427371366aac6a8d794d0a821870c94bfd7f09f1.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Box pleated skirt/1642737132862b5292d48b7e8e963dfacc409e13fe.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Box pleated skirt/164273713127243b06d8b13df3b85295ff1028adaf.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["inverted triangle"],
+      "relatedProducts": [72,73,75,76,77,78,79,80,81,82,83,84,85,86,87],
+      "product_key": "Box pleated skirt",
+      "matching_product": [72,73,75,76,77,78,79,80,81,82,83,84,85,86,87],
+      "color": ["Burgundy"],
+      "price": "800 LE",
+      "category": 7
+    },
+    {
+      "id": 75,
+      "title": "woven balloon skirt with texture, black",
+      "description": "woven balloon skirt with texture, black",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/bubbled skirt/cocouture-skirts-1728-2304.jpg",
+        "assets/Lilly App - Latest Products/skirts/bubbled skirt/cocouture-skirts-1728-2304 (1).jpg",
+        "assets/Lilly App - Latest Products/skirts/bubbled skirt/cocouture-skirts-1728-2304 (2).jpg",
+        "assets/Lilly App - Latest Products/skirts/bubbled skirt/cocouture-tops-mouwloos-1728-2304.jpg",
+        "assets/Lilly App - Latest Products/skirts/bubbled skirt/cocouture-tops-mouwloos-1728-2304 (1).jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle"],
+      "relatedProducts": [72,73,74,75,77,78,79,80,81,82,83,84,85,86,87],
+      "product_key": "bubbled skirt",
+      "matching_product": [72,73,74,75,77,78,79,80,81,82,83,84,85,86,87],
+      "color": ["Black"],
+      "price": "600 LE",
+      "category": 7
+    },
+    {
+      "id": 76,
+      "title": "Elastic Waist Belted Detailed Straight Skirt, dull orange",
+      "description": "Elastic Waist Belted Detailed Straight Skirt, dull orange",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Elastic Waist, full Skirt/7c8774cc-13b2-4616-880f-706be9be15e9_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/Elastic Waist, full Skirt/217aa709-5143-4aca-95e5-ac1dab779fae_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/Elastic Waist, full Skirt/843bb9c3-eeac-4c8e-8453-02e212c45f99_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/Elastic Waist, full Skirt/c9f765ad-755c-4ee0-81cb-86250a2aa9dd_quality90.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","pear","hour-glass"],
+      "relatedProducts": [72,73,74,75,77,78,79,80,81,82,83,84,85,86,87],
+      "product_key": "Elastic Waist, full Skirt",
+      "matching_product": [72,73,74,75,77,78,79,80,81,82,83,84,85,86,87],
+      "color": ["Orange"],
+      "price": "800 LE",
+      "category": 7
+    },
+    {
+      "id": 77,
+      "title": "Long flared skirt, cotton polyester gabardine, belt with buckle",
+      "description": "Long flared skirt, cotton polyester gabardine, belt with buckle",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/flared skirt/17150770_37231952_1920.jpg",
+        "assets/Lilly App - Latest Products/skirts/flared skirt/17150770_37231954_1920.jpg",
+        "assets/Lilly App - Latest Products/skirts/flared skirt/17150770_37231958_1920.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","pear","apple"],
+      "relatedProducts": [72,73,74,75,76,78,79,80,81,82,83,84,85,86,87],
+      "product_key": "flared skirt",
+      "matching_product": [72,73,74,75,76,78,79,80,81,82,83,84,85,86,87],
+      "color": ["Coffee"],
+      "price": "900 LE",
+      "category": 7
+    },
+    {
+      "id": 78,
+      "title": "A-Line Lined Basic Mini Skirt",
+      "description": "A-Line Lined Basic Mini Skirt",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Gored skirt/X1217AZ_22SP_BK27_01_01.jpg",
+        "assets/Lilly App - Latest Products/skirts/Gored skirt/X1217AZ_22SP_BK27_03_01.jpg",
+        "assets/Lilly App - Latest Products/skirts/Gored skirt/X1217AZ_22SP_BK27_06_01.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [72,73,74,75,76,77,79,80,81,82,83,84,85,86,87],
+      "product_key": "Gored skirt",
+      "matching_product": [72,73,74,75,76,77,79,80,81,82,83,84,85,86,87],
+      "color": ["Black"],
+      "price": "700 LE",
+      "category": 7
+    },
+    {
+      "id": 79,
+      "title": "High Waist Bodycon Skirt, burgundy",
+      "description": "High Waist Bodycon Skirt, burgundy",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/high-waist, Bodycon/1603522022c17c3f2ac9a7188b3766f223256d0152.jpeg",
+        "assets/Lilly App - Latest Products/skirts/high-waist, Bodycon/1603522027a75efdfd55d6f2355201c76e314d199c.jpeg",
+        "assets/Lilly App - Latest Products/skirts/high-waist, Bodycon/160352201838c7748586c6b05bde5fae5dd47679de.jpeg",
+        "assets/Lilly App - Latest Products/skirts/high-waist, Bodycon/160352202098bea787b9dfa200761d1c32106e77a9.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["apple"],
+      "relatedProducts": [72,73,74,75,76,77,78,80,81,82,83,84,85,86,87],
+      "product_key": "high-waist, Bodycon",
+      "matching_product": [72,73,74,75,76,77,78,80,81,82,83,84,85,86,87],
+      "color": ["Burgundy"],
+      "price": "750 LE",
+      "category": 7
+    },
+    {
+      "id": 80,
+      "title": "Elastic Waist Patterned Ruffle layered Detailed",
+      "description": "Elastic Waist Patterned Ruffle layered Detailed",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/layered skirt/0c4f8d32-7129-430a-b6e4-5ff6bbc3ed80_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/layered skirt/0e8bc35d-d738-43c8-be80-f02d8c201a96_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/layered skirt/52008004-7551-4239-91fc-5c7dba2cf2b4_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/layered skirt/c9342aeb-75fd-4ce5-8a6d-9184e5b97c7c_quality90.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle"],
+      "relatedProducts": [72,73,74,75,76,77,78,79,81,82,83,84,85,86,87],
+      "product_key": "layered skirt",
+      "matching_product": [72,73,74,75,76,77,78,79,81,82,83,84,85,86,87],
+      "color": ["Beige"],
+      "price": "670 LE",
+      "category": 7
+    },
+    {
+      "id": 81,
+      "title": "High-waist midi Pencil skirt with side slit, black",
+      "description": "High-waist midi Pencil skirt with side slit, black",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Pencil skirt/5644062800_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/skirts/Pencil skirt/5644062800_2_2_1.jpg",
+        "assets/Lilly App - Latest Products/skirts/Pencil skirt/5644062800_2_3_1.jpg",
+        "assets/Lilly App - Latest Products/skirts/Pencil skirt/5644062800_6_1_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass"],
+      "relatedProducts": [72,73,74,75,76,77,78,79,80,82,83,84,85,86,87],
+      "product_key": "Pencil skirt",
+      "matching_product": [72,73,74,75,76,77,78,79,80,82,83,84,85,86,87],
+      "color": ["Black"],
+      "price": "880 LE",
+      "category": 7
+    },
+    {
+      "id": 82,
+      "title": "pleated checked twill skirt with a button at one side",
+      "description": "pleated checked twill skirt with a button at one side",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/pleated checked skirt/4e42e079e8dbef0e379ef932ebe8cf9e065f321f.jpg",
+        "assets/Lilly App - Latest Products/skirts/pleated checked skirt/7950bfcaeae44937fbb5443446068c9c17142147.jpg",
+        "assets/Lilly App - Latest Products/skirts/pleated checked skirt/78830d1fdaecd21096fd21a8335fd6cc2daf1d7c.jpg",
+        "assets/Lilly App - Latest Products/skirts/pleated checked skirt/baf9c201bc8785dd69dd0d29a3c616f5a9adab2b.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": [],
+      "relatedProducts": [72,73,74,75,76,77,78,79,80,81,83,84,85,86,87],
+      "product_key": "pleated checked skirt",
+      "matching_product": [72,73,74,75,76,77,78,79,80,81,83,84,85,86,87],
+      "color": ["Black","White"],
+      "price": "700 LE",
+      "category": 7
+    },
+    {
+      "id": 83,
+      "title": "Elastic Waist Plain Chiffon Women's Pleated Skirt",
+      "description": "Elastic Waist Plain Chiffon Women's Pleated Skirt",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Pleated Skirt/5bb5ea2e-17fc-428e-8bdc-3261c03e0036_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/Pleated Skirt/7b4e05aa-8a23-43de-90a0-20a934908c8f_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/Pleated Skirt/b6942a02-08a2-4307-9a45-edc2582dff92_quality90.jpg",
+        "assets/Lilly App - Latest Products/skirts/Pleated Skirt/cfe49163-4781-422f-82b6-13375253a807_quality90.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": [],
+      "relatedProducts": [72,73,74,75,76,77,78,79,80,81,82,84,85,86,87],
+      "product_key": "Pleated Skirt",
+      "matching_product": [72,73,74,75,76,77,78,79,80,81,82,84,85,86,87],
+      "color": ["Black"],
+      "price": "850 LE",
+      "category": 7
+    },
+    {
+      "id": 84,
+      "title": "Frill Trim Tie Front Layered Skirt, army green",
+      "description": "Frill Trim Tie Front Layered Skirt, army green",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Tiered skirt/1607570286b6c2e0e8629ae7d358351f11f1bd254d.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Tiered skirt/16075702831d4dbdca76ada34942667972ffabd7ec.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Tiered skirt/16075702934f1a1636d9d03a656347d9c78ab78ce1.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": [],
+      "relatedProducts": [72,73,74,75,76,77,78,79,80,81,82,83,85,86,87],
+      "product_key": "Tiered skirt",
+      "matching_product": [72,73,74,75,76,77,78,79,80,81,82,83,85,86,87],
+      "color": ["Olive"],
+      "price": "780 LE",
+      "category": 7
+    },
+    {
+      "id": 85,
+      "title": "Trim Trumpet Skirt in Heather Grey, cotton jersey",
+      "description": "Trim Trumpet Skirt in Heather Grey, cotton jersey",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9903_1024x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9904_1024x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9910_1024x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9915_1024x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9921_1024x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9945_1024x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9946_1024x.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Trumpet skirt/IMG_9950_1024x.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["apple"],
+      "relatedProducts": [72,73,74,75,76,77,78,79,80,81,82,83,84,86,87],
+      "product_key": "Trumpet skirt",
+      "matching_product": [72,73,74,75,76,77,78,79,80,81,82,83,84,86,87],
+      "color": ["Grey"],
+      "price": "560 LE",
+      "category": 7
+    },
+    {
+      "id": 86,
+      "title": "Solid Tulip Maroon Skirt",
+      "description": "Solid Tulip Maroon Skirt",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Tulip skirt/s-1-sfskrt3148-sassafras-original-imafuhytpskmazry.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Tulip skirt/s-1-sfskrt3148-sassafras-original-imafuhyxvzwdc7zx.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Tulip skirt/s-1-sfskrt3148-sassafras-original-imafuhzyyxrnyqmk.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear","inverted triangle"],
+      "relatedProducts": [72,73,74,75,76,77,78,79,80,81,82,83,84,85,87],
+      "product_key": "Tulip skirt",
+      "matching_product": [72,73,74,75,76,77,78,79,80,81,82,83,84,85,87],
+      "color": ["Red"],
+      "price": "770 LE",
+      "category": 7
+    },
+    {
+      "id": 87,
+      "title": "Ditsy Floral Ruffle Trim Knot Wrap Skirt, Knee length, high-waist, pink",
+      "description": "Ditsy Floral Ruffle Trim Knot Wrap Skirt, Knee length, high-waist, pink",
+      "images": [
+        "assets/Lilly App - Latest Products/skirts/Wrap Skirt, high-waist/1646622952ebf91a2f1ffb1a196da61ed2ba842bc2.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Wrap Skirt, high-waist/16466229627b799e5c9dc2ad5ae6751beea781036e.jpeg",
+        "assets/Lilly App - Latest Products/skirts/Wrap Skirt, high-waist/164662295425071bad1f059747b9a48641dd84ad0f.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["apple"],
+      "relatedProducts": [72,73,74,75,76,77,78,79,80,81,82,83,84,85,86],
+      "product_key": "Wrap Skirt, high-waist",
+      "matching_product": [72,73,74,75,76,77,78,79,80,81,82,83,84,85,86],
+      "color": ["Red","White"],
+      "price": "870 LE",
+      "category": 7
+    },
+
+
+
+    {
+      "id": 88,
+      "title": "Black Cargo capris Trousers With Buckle Belt, Cuffed Bottoms, Side Pockets",
+      "description": "Black Cargo capris Trousers With Buckle Belt, Cuffed Bottoms, Side Pockets",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Cargo, Side Pockets/black-cargo-pants-womens-styledup-fashion.jpg",
+        "assets/Lilly App - Latest Products/trouses/Cargo, Side Pockets/black-cargo-trousers-with-belt-styledup-fashion.jpg",
+        "assets/Lilly App - Latest Products/trouses/Cargo, Side Pockets/womens-black-cargo-trousers-styledup-fashion.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle","apple"],
+      "relatedProducts": [89,90,91,92,93,94,95,96,97,98,99,100],
+      "product_key": "Cargo, Side Pockets",
+      "matching_product": [89,90,91,92,93,94,95,96,97,98,99,100],
+      "color": ["Black"],
+      "price": "700 LE",
+      "category": 8
+    },
+    {
+      "id": 89,
+      "title": "Cargo casual pants, beige",
+      "description": "Cargo casual pants, beige",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Cargo 01/51Ug-T1PZXL._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/trouses/Cargo 01/51ux4cpoH3L._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/trouses/Cargo 01/71oXVSJ+OQL._AC_SY741_.jpg",
+        "assets/Lilly App - Latest Products/trouses/Cargo 01/5194h8RZhwL._AC_SY741_.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","apple"],
+      "relatedProducts": [88,90,91,92,93,94,95,96,97,98,99,100],
+      "product_key": "Cargo 01",
+      "matching_product": [88,90,91,92,93,94,95,96,97,98,99,100],
+      "color": ["Beige"],
+      "price": "750 LE",
+      "category": 8
+    },
+    {
+      "id": 90,
+      "title": "Wide Leg capris Culotte Trousers, side seam pockets and large belt loops, camel",
+      "description": "Wide Leg capris Culotte Trousers, side seam pockets and large belt loops, camel",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Culottes/140016206-02-leah-wide-leg-culotte-trousers.jpg",
+        "assets/Lilly App - Latest Products/trouses/Culottes/140016206-03-leah-wide-leg-culotte-trousers.jpg",
+        "assets/Lilly App - Latest Products/trouses/Culottes/140016206-05-leah-wide-leg-culotte-trousers.jpg",
+        "assets/Lilly App - Latest Products/trouses/Culottes/140016206-99-leah-wide-leg-culotte-trousers.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["inverted triangle"],
+      "relatedProducts": [88,89,91,92,93,94,95,96,97,98,99,100],
+      "product_key": "Culottes",
+      "matching_product": [88,89,91,92,93,94,95,96,97,98,99,100],
+      "color": ["Beige"],
+      "price": "850 LE",
+      "category": 8
+    },
+    {
+      "id": 91,
+      "title": "flowy wide leg pants, high-waist with an elastic waistband",
+      "description": "flowy wide leg pants, high-waist with an elastic waistband",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/flowy, high rise/9929039800_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/trouses/flowy, high rise/9929039800_6_1_1.jpg",
+        "assets/Lilly App - Latest Products/trouses/flowy, high rise/9929039800_6_3_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass","pear","apple"],
+      "relatedProducts": [88,89,90,92,93,94,95,96,97,98,99,100],
+      "product_key": "flowy, high rise",
+      "matching_product": [88,89,90,92,93,94,95,96,97,98,99,100],
+      "color": ["Black"],
+      "price": "650 LE",
+      "category": 8
+    },
+    {
+      "id": 92,
+      "title": "Harem Pants, black,side split",
+      "description": "Harem Pants, black,side split",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Hareem/991eadea83c84921a154d61934a2b173.jpg",
+        "assets/Lilly App - Latest Products/trouses/Hareem/af9a83b59db440c3bfb5c2a75587e905.jpg",
+        "assets/Lilly App - Latest Products/trouses/Hareem/c3d7bc6a345a47cdbe3215f0a715fa45.jpg",
+        "assets/Lilly App - Latest Products/trouses/Hareem/H8cb2efb3556648f99ef56fe3fa564aad1.jpg_Q55.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle"],
+      "relatedProducts": [88,89,90,91,93,94,95,96,97,98,99,100],
+      "product_key": "Hareem",
+      "matching_product": [88,89,90,91,93,94,95,96,97,98,99,100],
+      "color": ["Black"],
+      "price": "1050 LE",
+      "category": 8
+    },
+    {
+      "id": 93,
+      "title": "High-waist trousers with front pockets, Straight-leg trousers with turn-up hems",
+      "description": "High-waist trousers with front pockets, Straight-leg trousers with turn-up hems",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/high rise, Straight, Turn-up/9240410800_2_1_1 (1).jpg",
+        "assets/Lilly App - Latest Products/trouses/high rise, Straight, Turn-up/9240410800_2_2_1.jpg",
+        "assets/Lilly App - Latest Products/trouses/high rise, Straight, Turn-up/9240410800_6_2_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","inverted triangle"],
+      "relatedProducts": [88,89,90,91,92,94,95,96,97,98,99,100],
+      "product_key": "high rise, Straight, Turn-up",
+      "matching_product": [88,89,90,91,92,94,95,96,97,98,99,100],
+      "color": ["Black"],
+      "price": "950 LE",
+      "category": 8
+    },
+    {
+      "id": 94,
+      "title": "palazzo black trousers",
+      "description": "palazzo black trousers",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Palazzo/SARAH-JoeyPalazzoTrousersinBlack_1_800x.jpg",
+        "assets/Lilly App - Latest Products/trouses/Palazzo/SARAH-JoeyPalazzoTrousersinBlack_2_1200x_crop_center.jpg",
+        "assets/Lilly App - Latest Products/trouses/Palazzo/SARAH-JoeyPalazzoTrousersinBlack_3_1200x_crop_center.jpg",
+        "assets/Lilly App - Latest Products/trouses/Palazzo/SARAH-JoeyPalazzoTrousersinBlack_1200x_crop_center.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["inverted triangle"],
+      "relatedProducts": [88,89,90,91,92,93,95,96,97,98,99,100],
+      "product_key": "Palazzo",
+      "matching_product": [88,89,90,91,92,93,95,96,97,98,99,100],
+      "color": ["Black"],
+      "price": "990 LE",
+      "category": 8
+    },
+    {
+      "id": 95,
+      "title": "Pink Pleated Flared Parallel Trousers",
+      "description": "Pink Pleated Flared Parallel Trousers",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Pleated, Flared/96c14966-5947-4c77-a08e-79fe69ccdfe61621507925028-5.jpg",
+        "assets/Lilly App - Latest Products/trouses/Pleated, Flared/439e3814-074b-47fe-bb95-b93ec11bb9e21621507924982-3.jpg",
+        "assets/Lilly App - Latest Products/trouses/Pleated, Flared/e4781f95-db7d-491d-ad33-6f535562366f1621507925049-6.jpg",
+        "assets/Lilly App - Latest Products/trouses/Pleated, Flared/f5689eaf-1c8d-4709-880d-3a8433b45c011621507924963-2.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["pear","inverted triangle","apple"],
+      "relatedProducts": [88,89,90,91,92,93,94,96,97,98,99,100],
+      "product_key": "Pleated, Flared",
+      "matching_product": [88,89,90,91,92,93,94,96,97,98,99,100],
+      "color": ["Kashmiri"],
+      "price": "660 LE",
+      "category": 8
+    },
+    {
+      "id": 96,
+      "title": "Slim Leg Beauty Trousers, Grey, Side split detail at hem",
+      "description": "Slim Leg Beauty Trousers, Grey, Side split detail at hem",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Slim trouses/womens-crepe-slim-leg-beauty-trousers-grey-p1497-151425_image.jpg",
+        "assets/Lilly App - Latest Products/trouses/Slim trouses/womens-crepe-slim-leg-beauty-trousers-grey-p1497-151458_image.jpg",
+        "assets/Lilly App - Latest Products/trouses/Slim trouses/womens-crepe-slim-leg-beauty-trousers-grey-p1497-151491_image.jpg",
+        "assets/Lilly App - Latest Products/trouses/Slim trouses/womens-crepe-slim-leg-beauty-trousers-grey-p1497-151524_image.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass"],
+      "relatedProducts": [87,88,89,90,91,92,93,94,95,97,98],
+      "product_key": "Slim trouses",
+      "matching_product": [86,87,88,89,90,91,92,93,95,97,98],
+      "color": ["Grey"],
+      "price": "860 LE",
+      "category": 8
+    },
+    {
+      "id": 97,
+      "title": "tapered trousers, navy blue",
+      "description": "tapered trousers, navy blue",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers/01_14025961_4.jpg",
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers/23_14025961_2.jpg",
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers/25_14025961_3.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [88,89,90,91,92,93,94,95,96,98,99,100],
+      "product_key": "Tapered trousers",
+      "matching_product": [88,89,90,91,92,93,94,95,96,98,99,100],
+      "color": ["Black"],
+      "price": "750 LE",
+      "category": 8
+    },
+    {
+      "id": 98,
+      "title": "high-waist trousers with lined belt, off-white",
+      "description": "high-waist trousers with lined belt, off-white",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers 01/4387630712_1_1_1.jpg",
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers 01/4387630712_2_2_1.jpg",
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers 01/4387630712_2_4_1.jpg",
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers 01/4387630712_6_1_1.jpg",
+        "assets/Lilly App - Latest Products/trouses/Tapered trousers 01/4387630712_6_2_1.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["hour-glass"],
+      "relatedProducts": [88,89,90,91,92,93,94,95,96,97,99,100],
+      "product_key": "Tapered trousers 01",
+      "matching_product": [88,89,90,91,92,93,94,95,96,97,99,100],
+      "color": ["White"],
+      "price": "600 LE",
+      "category": 8
+    },
+    {
+      "id": 99,
+      "title": "grey turn up crop trousers",
+      "description": "grey turn up crop trousers",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Turn-up/whistles-turn-up-crop-trouser-grey-01.jpg",
+        "assets/Lilly App - Latest Products/trouses/Turn-up/whistles-turn-up-crop-trouser-grey-02.jpg",
+        "assets/Lilly App - Latest Products/trouses/Turn-up/whistles-turn-up-crop-trouser-grey-03.jpg",
+        "assets/Lilly App - Latest Products/trouses/Turn-up/whistles-turn-up-crop-trouser-grey-99.jpg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","inverted triangle"],
+      "relatedProducts": [88,89,90,91,92,93,94,95,96,97,98,100],
+      "product_key": "Turn-up",
+      "matching_product": [88,89,90,91,92,93,94,95,96,97,98,100],
+      "color": ["Black"],
+      "price": "750 LE",
+      "category": 8
+    },
+    {
+      "id": 100,
+      "title": "High Waist Wide Leg Pants",
+      "description": "High Waist Wide Leg Pants",
+      "images": [
+        "assets/Lilly App - Latest Products/trouses/Wide leg/1596683359e6a34f41b6e8c44cfc2f22f58ecef411.jpeg",
+        "assets/Lilly App - Latest Products/trouses/Wide leg/1596683364e8f066a42fc675c27e26fb9cd2c64dae.jpeg",
+        "assets/Lilly App - Latest Products/trouses/Wide leg/1596683369aa9e6b69438d8a2471adca61b65fd06e.jpeg",
+        "assets/Lilly App - Latest Products/trouses/Wide leg/159668337471a1c8ad928e2d7864dd882430516553.jpeg",
+        "assets/Lilly App - Latest Products/trouses/Wide leg/1596683379713b4e7bd3b3ec887e54180eb6a11c57.jpeg"
+      ],
+      "dimensions": ["XS","S","M","L"],
+      "shapes": ["rectangle","hour-glass","pear","apple"],
+      "relatedProducts": [88,89,90,91,92,93,94,95,96,97,98,99],
+      "product_key": "Wide leg",
+      "matching_product": [88,89,90,91,92,93,94,95,96,97,98,99],
+      "color": ["Beige"],
+      "price": "690 LE",
+      "category": 8
+    }
+
+
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Blouses",
+      "icon": null
+    },
+    {
+      "id": 2,
+      "name": "Dresses",
+      "icon": null
+    },
+    {
+      "id": 3,
+      "name": "Jackets",
+      "icon": null
+    },
+    {
+      "id": 4,
+      "name": "Jeans",
+      "icon": null
+    },
+    {
+      "id": 5,
+      "name": "Jumpsuits",
+      "icon": null
+    },
+    {
+      "id": 6,
+      "name": "Shorts",
+      "icon": null
+    },
+    {
+      "id": 7,
+      "name": "Skirts",
+      "icon": null
+    },
+    {
+      "id": 8,
+      "name": "Trousers",
+      "icon": null
+    }
+  ]
+
+}
