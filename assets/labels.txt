@@ -1,0 +1,7 @@
+Blouse
+Dress
+Jacket
+Jumpsuit
+Pants
+Short
+Skirt
