@@ -434,107 +434,109 @@ class _MenuItemScreenState extends State<MenuItemScreen> {
                                         //   ),
                                         // ],
                                       ),
-                                      child: Column(
-                                        crossAxisAlignment: CrossAxisAlignment.center,
-                                        children: [
-                                          Padding(
-                                            padding: const EdgeInsets.symmetric(vertical: 4,horizontal: 8.0),
-                                            child: Stack(
-                                              children:[
-                                                Container(
-                                                height: 140,
-                                                child:
-                                                ClipRRect(
-                                                  borderRadius: BorderRadius.circular(10),
-                                                  child: Image.asset(widget.menuModel!.products.firstWhere((element) =>
-                                                  element.id==widget.menuModel!.products.firstWhere((element) =>
-                                                  element== widget.product!).relatedProducts[index]).images[0],fit: BoxFit.fill,),
-                                                ),
-                                                ),
-                                                Positioned(
-                                                  bottom: 20,
-                                                  left: 40,
-                                                  child: GestureDetector(
-                                                    onTap: (){
-                                                      Navigator.push(context,PageRouteBuilder(
-
-                                                        pageBuilder: (c, a1, a2) => MenuItemScreen(product:widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]),menuModel: widget.menuModel,),
-                                                        transitionsBuilder: (context, animation, secondaryAnimation, child) {
-                                                          return FadeTransition(
-                                                            opacity: animation.drive(Tween(begin: 0.1, end: 1.0)),
-                                                            child: child,
-                                                          );
-                                                        },
-                                                        transitionDuration: Duration(milliseconds: 300),
-                                                      ));
-                                                      if(userProvider.user!=null){
-                                                        if(cartModel!=null){
-                                                        if(cartModel!.products.contains(widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id)){
-                                                          _success();
-                                                        }else{
-                                                          cartModel!.products.add(widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id);
-                                                          cartModel!.quantity.add(1);
-                                                          if(userProvider.user!.size!=null){
-                                                            cartModel!.sizes.add(userProvider.user!.size!);
-                                                          }else{
-                                                            cartModel!.sizes.add('XS');
-                                                          }
-                                                          serviceController.saveCardToSharedPref(cartModelToJson(cartModel!));
-                                                          _success();
-                                                        }
-                                                      }else{
-                                                          if(userProvider.user!.size!=null){
-                                                            cartModel = CartModel(products: [widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id],quantity: [1],sizes: [userProvider.user!.size!], orderStatus: "pending");
-                                                          }else{
-                                                            cartModel = CartModel(products: [widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id],quantity: [1],sizes: ['XS'], orderStatus: "pending");
-                                                          }
-                                                        serviceController.saveCardToSharedPref(cartModelToJson(cartModel!));
-                                                        _success();
-                                                      }
-                                                      }else{
-                                                        Navigator.pushReplacement(context,PageRouteBuilder(
-
-                                                          pageBuilder: (c, a1, a2) => WelcomeScreen(),
+                                      child: SingleChildScrollView(
+                                        child: Column(
+                                          crossAxisAlignment: CrossAxisAlignment.center,
+                                          children: [
+                                            Padding(
+                                              padding: const EdgeInsets.symmetric(vertical: 4,horizontal: 8.0),
+                                              child: Stack(
+                                                children:[
+                                                  Container(
+                                                  height: 140,
+                                                  child:
+                                                  ClipRRect(
+                                                    borderRadius: BorderRadius.circular(10),
+                                                    child: Image.asset(widget.menuModel!.products.firstWhere((element) =>
+                                                    element.id==widget.menuModel!.products.firstWhere((element) =>
+                                                    element== widget.product!).relatedProducts[index]).images[0],fit: BoxFit.fill,),
+                                                  ),
+                                                  ),
+                                                  Positioned(
+                                                    bottom: 20,
+                                                    left: 40,
+                                                    child: GestureDetector(
+                                                      onTap: (){
+                                                        Navigator.push(context,PageRouteBuilder(
+                                        
+                                                          pageBuilder: (c, a1, a2) => MenuItemScreen(product:widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]),menuModel: widget.menuModel,),
                                                           transitionsBuilder: (context, animation, secondaryAnimation, child) {
                                                             return FadeTransition(
                                                               opacity: animation.drive(Tween(begin: 0.1, end: 1.0)),
                                                               child: child,
                                                             );
                                                           },
-                                                          transitionDuration: Duration(milliseconds: 500),
+                                                          transitionDuration: Duration(milliseconds: 300),
                                                         ));
-                                                      }
-                                                    },
-                                                    child: Container(
-                                                      height: 24,
-                                                      width: 24,
-                                                      decoration: BoxDecoration(
-                                                          borderRadius: BorderRadius.circular(12),
-                                                          color: CustomColors.MainColor,
-                                                          border: Border.all(color: CustomColors.white)
+                                                        if(userProvider.user!=null){
+                                                          if(cartModel!=null){
+                                                          if(cartModel!.products.contains(widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id)){
+                                                            _success();
+                                                          }else{
+                                                            cartModel!.products.add(widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id);
+                                                            cartModel!.quantity.add(1);
+                                                            if(userProvider.user!.size!=null){
+                                                              cartModel!.sizes.add(userProvider.user!.size!);
+                                                            }else{
+                                                              cartModel!.sizes.add('XS');
+                                                            }
+                                                            serviceController.saveCardToSharedPref(cartModelToJson(cartModel!));
+                                                            _success();
+                                                          }
+                                                        }else{
+                                                            if(userProvider.user!.size!=null){
+                                                              cartModel = CartModel(products: [widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id],quantity: [1],sizes: [userProvider.user!.size!], orderStatus: "pending");
+                                                            }else{
+                                                              cartModel = CartModel(products: [widget.menuModel!.products.firstWhere((element) => element.id == widget.menuModel!.products.firstWhere((element) => element == widget.product!).relatedProducts[index]).id],quantity: [1],sizes: ['XS'], orderStatus: "pending");
+                                                            }
+                                                          serviceController.saveCardToSharedPref(cartModelToJson(cartModel!));
+                                                          _success();
+                                                        }
+                                                        }else{
+                                                          Navigator.pushReplacement(context,PageRouteBuilder(
+                                        
+                                                            pageBuilder: (c, a1, a2) => WelcomeScreen(),
+                                                            transitionsBuilder: (context, animation, secondaryAnimation, child) {
+                                                              return FadeTransition(
+                                                                opacity: animation.drive(Tween(begin: 0.1, end: 1.0)),
+                                                                child: child,
+                                                              );
+                                                            },
+                                                            transitionDuration: Duration(milliseconds: 500),
+                                                          ));
+                                                        }
+                                                      },
+                                                      child: Container(
+                                                        height: 24,
+                                                        width: 24,
+                                                        decoration: BoxDecoration(
+                                                            borderRadius: BorderRadius.circular(12),
+                                                            color: CustomColors.MainColor,
+                                                            border: Border.all(color: CustomColors.white)
+                                                        ),
+                                                        alignment: Alignment.center,
+                                                        child: const Icon(Icons.add,color: CustomColors.white,size: 16,),
                                                       ),
-                                                      alignment: Alignment.center,
-                                                      child: const Icon(Icons.add,color: CustomColors.white,size: 16,),
                                                     ),
                                                   ),
-                                                ),
-                                              ],
+                                                ],
+                                              ),
                                             ),
-                                          ),
-                                          Padding(
-                                            padding: const EdgeInsets.symmetric(vertical: 4,horizontal: 8.0),
-                                            child: Column(
-                                              crossAxisAlignment: CrossAxisAlignment.start,
-                                              mainAxisAlignment: MainAxisAlignment.start,
-                                              children: [
-                                                Container(child: Text(widget.menuModel!.products.firstWhere((element) =>
-                                                element.id==widget.menuModel!.products.firstWhere((element) =>
-                                                element== widget.product!).relatedProducts[index]).title,overflow: TextOverflow.ellipsis,style: TextStyle(fontSize: 14,fontWeight: FontWeight.w400,color: CustomColors.black)),),
-
-                                              ],
+                                            Padding(
+                                              padding: const EdgeInsets.symmetric(vertical: 4,horizontal: 8.0),
+                                              child: Column(
+                                                crossAxisAlignment: CrossAxisAlignment.start,
+                                                mainAxisAlignment: MainAxisAlignment.start,
+                                                children: [
+                                                  Container(child: Text(widget.menuModel!.products.firstWhere((element) =>
+                                                  element.id==widget.menuModel!.products.firstWhere((element) =>
+                                                  element== widget.product!).relatedProducts[index]).title,overflow: TextOverflow.ellipsis,style: TextStyle(fontSize: 14,fontWeight: FontWeight.w400,color: CustomColors.black)),),
+                                        
+                                                ],
+                                              ),
                                             ),
-                                          ),
-                                        ],),
+                                          ],),
+                                      ),
                                     ),
                                   ),
 

@@ -12,7 +12,6 @@ import 'package:tflite_flutter/tflite_flutter.dart';
 import 'package:tflite_flutter/tflite_flutter.dart' as tfl;
 import 'package:image_picker/image_picker.dart';
 import 'dart:ui';
-import 'package:tflite_flutter_helper/tflite_flutter_helper.dart';
 
 
 
@@ -74,10 +73,6 @@ class _ScannerScreenState extends State<ScannerScreen> {
     var outputTypedData = Uint8List.fromList(outputList);
     var output = outputTypedData.buffer.asUint8List();
     interpreter.run(input, output);
-
-// Convert output tensor shape from [1, 25200, 18] to [1, 20, 20, 90]
-    var outputTypedDataViewShape = [1, 20, 20, 90];
-    var outputTypedDataViewReshaped = output.buffer.asUint8List().reshape(outputTypedDataViewShape);
   }
 
   Uint8List imageToByteListUint8(File file) {

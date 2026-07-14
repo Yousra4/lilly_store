@@ -26,7 +26,7 @@ class ServiceController {
     if (myData != null) {
       myData.add(userData);
 
-    }else{
+    } else{
       myData = [userData];
     }
     await prefs.setStringList('userData', myData);

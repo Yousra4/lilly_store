@@ -53,8 +53,8 @@ class _HomeScreenState extends State<HomeScreen> {
   // TabController? _tabController;
   ScrollController? _scrollController;
   bool? fixedScroll;
-  CarouselController? carouselController;
-  CarouselController? carouselController2;
+  CarouselSliderController? carouselController;
+  CarouselSliderController? carouselController2;
 
   String? uShape;
 
@@ -65,8 +65,8 @@ class _HomeScreenState extends State<HomeScreen> {
   //   _scrollController!.addListener(_scrollListener);
   //   // _tabController = TabController(length: 6, vsync: this);
   //   // _tabController!.addListener(_smoothScrollToTop);
-    carouselController = CarouselController();
-    carouselController2 = CarouselController();
+    carouselController = CarouselSliderController();
+    carouselController2 = CarouselSliderController();
     super.initState();
     loadData();
     loadCartData();

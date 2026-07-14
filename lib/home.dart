@@ -1,7 +1,8 @@
 import 'dart:io';
+
 import 'package:flutter/material.dart';
-import 'package:tflite/tflite.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:lili_store/utils/tflite_image_classifier.dart';
 
 class Home extends StatefulWidget {
   @override
@@ -12,11 +13,12 @@ class _HomeState extends State<Home> {
   bool _loading = true;
   late File _image;
   late List _output;
-  final picker = ImagePicker(); //allows us to pick image from gallery or camera
+  final picker = ImagePicker();
+
+  TfliteImageClassifier? _classifier;
 
   @override
   void initState() {
-    //initS is the first function that is executed by default when this class is called
     super.initState();
     loadModel().then((value) {
       setState(() {});
@@ -25,39 +27,38 @@ class _HomeState extends State<Home> {
 
   @override
   void dispose() {
-    //dis function disposes and clears our memory
+    _classifier?.close();
     super.dispose();
-    Tflite.close();
   }
 
-  classifyImage(File image) async {
-    //this function runs the model on the image
-    var output = await Tflite.runModelOnImage(
-      path: image.path,
-      numResults:
-          5, //the amout of categories our neural network can predict (here no. of animals)
+  Future<void> classifyImage(File image) async {
+    final c = _classifier;
+    if (c == null) return;
+    final output = c.classifyFile(
+      image,
+      numResults: 5,
       threshold: 0.5,
       imageMean: 127.5,
       imageStd: 127.5,
     );
     setState(() {
-      _output = output!;
+      _output = output;
       _loading = false;
     });
   }
 
-  loadModel() async {
-    //this function loads our model
-    await Tflite.loadModel(
-      model: 'assets/model_unquant.tflite',
-      labels: 'assets/labels.txt',
+  Future<void> loadModel() async {
+    _classifier?.close();
+    _classifier = await TfliteImageClassifier.load(
+      'assets/model_unquant.tflite',
+      'assets/labels.txt',
     );
+    await Future<void>.delayed(Duration.zero);
   }
 
-  pickImage() async {
-    //this function to grab the image from camera
+  Future<void> pickImage() async {
     var image = await picker.pickImage(source: ImageSource.camera);
-    if (image == null) return null;
+    if (image == null) return;
 
     setState(() {
       _image = File(image.path);
@@ -65,10 +66,9 @@ class _HomeState extends State<Home> {
     classifyImage(_image);
   }
 
-  pickGalleryImage() async {
-    //this function to grab the image from gallery
+  Future<void> pickGalleryImage() async {
     var image = await picker.pickImage(source: ImageSource.gallery);
-    if (image == null) return null;
+    if (image == null) return;
 
     setState(() {
       _image = File(image.path);
@@ -107,7 +107,7 @@ class _HomeState extends State<Home> {
               Container(
                 child: Center(
                   child: _loading == true
-                      ? null //show nothing if no picture selected
+                      ? null
                       : Container(
                           child: Column(
                             children: [
@@ -126,8 +126,7 @@ class _HomeState extends State<Home> {
                                 height: 25,
                                 thickness: 1,
                               ),
-                              // ignore: unnecessary_null_comparison
-                              _output != null
+                              _output.isNotEmpty
                                   ? Text(
                                       'The animal is: ${_output[0]['label']}',
                                       style: TextStyle(

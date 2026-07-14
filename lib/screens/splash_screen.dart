@@ -12,7 +12,6 @@ import 'package:lili_store/utils/HexColor.dart';
 import 'package:lili_store/utils/colors.dart';
 import 'package:lili_store/utils/service.dart';
 import 'package:provider/provider.dart';
-import 'package:tflite/tflite.dart';
 
 class SplashScreen extends StatefulWidget {
   @override
@@ -29,26 +28,25 @@ class _SplashScreenState extends State<SplashScreen> {
     loggedIn = await serviceController.readLoggedIn();
     if(loggedIn != null){
       await serviceController.loadUserFromSharedPref();
-
       if(serviceController.users!.any((element) => element.email==loggedIn)){
         userProvider.saveProfile(serviceController.users!.firstWhere((element) => element.email==loggedIn));
           Timer(
-              Duration(seconds: 2),
+              const Duration(seconds: 2),
                   () => Navigator.of(context).pushReplacement(MaterialPageRoute(
-                  builder: (BuildContext context) => BottomNavigationScreen())));
+                  builder: (BuildContext context) => const BottomNavigationScreen())));
       }
       else{
         Timer(
-            Duration(seconds: 2),
+            const Duration(seconds: 2),
                 () => Navigator.of(context).pushReplacement(MaterialPageRoute(
-                builder: (BuildContext context) => WelcomeScreen())));
+                builder: (BuildContext context) => const WelcomeScreen())));
         }
       }
       else{
         Timer(
-            Duration(seconds: 2),
+            const Duration(seconds: 2),
                 () => Navigator.of(context).pushReplacement(MaterialPageRoute(
-                builder: (BuildContext context) => WelcomeScreen())));
+                builder: (BuildContext context) => const WelcomeScreen())));
       }
     }
 
@@ -68,17 +66,14 @@ class _SplashScreenState extends State<SplashScreen> {
     print(bb);
     setState(() {});
     if(bb != null) {
-      if(bb.isBefore(DateTime(2024,5,1,23,59))){
+      if(bb.isBefore(DateTime(2027,5,1,23,59))){
         getData();
-
       }
-    }else{
-      if(dateTime.isBefore(DateTime(2024,5,1,23,59))){
+    } else{
+      if(dateTime.isBefore(DateTime(2027,5,1,23,59))){
         getData();
-
       }
     }
-
   }
 
   @override
@@ -97,7 +92,7 @@ class _SplashScreenState extends State<SplashScreen> {
             ),
             Container(
               alignment: Alignment.center,
-              child: Column(
+              child: const Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   SpinKitThreeBounce(color: CustomColors.MainColor,size: 20,),

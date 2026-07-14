@@ -3,8 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:tflite/tflite.dart';
-import 'package:tflite_flutter/tflite_flutter.dart';
+import 'package:lili_store/utils/yolo_flutter_vision.dart';
 
 class TfliteHome extends StatefulWidget {
   @override
@@ -20,6 +19,8 @@ class _TfliteHomeState extends State<TfliteHome> {
 
   List? _recognitions;
 
+  final _yolo = YoloFlutterVisionRunner();
+
   @override
   void initState() {
     super.initState();
@@ -32,19 +33,24 @@ class _TfliteHomeState extends State<TfliteHome> {
     });
   }
 
-  loadModel() async {
-    Tflite.close();
+  @override
+  void dispose() {
+    _yolo.close();
+    super.dispose();
+  }
+
+  Future<void> loadModel() async {
     try {
-      await Tflite.loadModel(
-        model: "assets/model_unquant.tflite",
-        labels: "assets/labels.txt",
+      await _yolo.load(
+        modelPath: 'assets/best-fp16.tflite',
+        labelsPath: 'assets/labels.txt',
       );
     } on PlatformException {
-      print("Failed to load the model");
+      print('Failed to load the model');
     }
   }
 
-  selectFromImagePicker() async {
+  Future<void> selectFromImagePicker() async {
     XFile? image = await ImagePicker().pickImage(source: ImageSource.gallery);
     if (image == null) return;
     setState(() {
@@ -53,18 +59,17 @@ class _TfliteHomeState extends State<TfliteHome> {
     predictImage(File(image.path));
   }
 
-  predictImage(File image) async {
-    if (image == null) return;
+  Future<void> predictImage(File image) async {
     await ssdMobileNet(image);
 
-    FileImage(image)
-        .resolve(ImageConfiguration())
-        .addListener((ImageStreamListener((ImageInfo info, bool _) {
-      setState(() {
-        _imageWidth = info.image.width.toDouble();
-        _imageHeight = info.image.height.toDouble();
-      });
-    })));
+    FileImage(image).resolve(ImageConfiguration()).addListener(
+      ImageStreamListener((ImageInfo info, bool _) {
+        setState(() {
+          _imageWidth = info.image.width.toDouble();
+          _imageHeight = info.image.height.toDouble();
+        });
+      }),
+    );
 
     setState(() {
       _image = image;
@@ -72,14 +77,16 @@ class _TfliteHomeState extends State<TfliteHome> {
     });
   }
 
-
-  ssdMobileNet(File image) async {
-
-    var recognitions = await Tflite.detectObjectOnImage(
-        path: image.path, numResultsPerClass: 1, threshold: 0.5);
+  Future<void> ssdMobileNet(File image) async {
+    final recognitions = await _yolo.detectOnImage(
+      image,
+      confThreshold: 0.5,
+      iouThreshold: 0.5,
+      classThreshold: 0.5,
+    );
     print(125);
     setState(() {
-      _recognitions = recognitions!;
+      _recognitions = recognitions;
     });
   }
 
@@ -87,10 +94,14 @@ class _TfliteHomeState extends State<TfliteHome> {
     if (_recognitions == null) return [];
 
     return _recognitions!.map((re) {
-      if (re["confidenceInClass"] < 0.5) return Container();
+      if (re['confidenceInClass'] < 0.5) return Container();
 
       var rect = Rect.fromLTWH(
-          re["rect"]["x"], re["rect"]["y"], re["rect"]["w"], re["rect"]["h"]);
+        re['rect']['x'],
+        re['rect']['y'],
+        re['rect']['w'],
+        re['rect']['h'],
+      );
 
       return Positioned(
         left: rect.left * screen.width,
@@ -105,7 +116,7 @@ class _TfliteHomeState extends State<TfliteHome> {
             ),
           ),
           child: Text(
-            "${re["detectedClass"]} ${(re["confidenceInClass"] * 100).toStringAsFixed(0)}%",
+            '${re['detectedClass']} ${(re['confidenceInClass'] * 100).toStringAsFixed(0)}%',
             style: TextStyle(
               background: Paint()..color = Colors.red,
               color: Colors.white,
@@ -117,47 +128,9 @@ class _TfliteHomeState extends State<TfliteHome> {
     }).toList();
   }
 
-  // List<Widget> renderBoxes(Size screen) {
-  //   if (_recognitions == null) return [];
-  //   if (_imageWidth == null || _imageHeight == null) return [];
-  //
-  //   double factorX = screen.width;
-  //   double factorY = _imageHeight! / _imageHeight! * screen.width;
-  //
-  //   Color blue = Colors.red;
-  //
-  //   return _recognitions!.map((re) {
-  //     return Positioned(
-  //         left: re["rect"]["x"] * factorX,
-  //         top: re["rect"]["y"] * factorY,
-  //         width: re["rect"]["w"] * factorX,
-  //         height: re["rect"]["h"] * factorY,
-  //         child: ((re["confidenceInClass"] > 0.50)) ? Container(
-  //           decoration: BoxDecoration(
-  //               border: Border.all(
-  //                 color: blue,
-  //                 width: 3,
-  //               )),
-  //           child: Text(
-  //             "${re["detectedClass"]} ${(re["confidenceInClass"] * 100)
-  //                 .toStringAsFixed(0)}%",
-  //             style: TextStyle(
-  //               background: Paint()
-  //                 ..color = blue,
-  //               color: Colors.white,
-  //               fontSize: 15,
-  //             ),
-  //           ),
-  //         ) : Container()
-  //     );
-  //   }).toList();
-  // }
-
   @override
   Widget build(BuildContext context) {
-    Size size = MediaQuery
-        .of(context)
-        .size;
+    Size size = MediaQuery.of(context).size;
 
     List<Widget> stackChildren = [];
 
@@ -165,7 +138,9 @@ class _TfliteHomeState extends State<TfliteHome> {
       top: 0.0,
       left: 0.0,
       width: size.width,
-      child: _image == null ? Text("No Image Selected") : Image.file(_image!),
+      child: _image == null
+          ? Text('No Image Selected')
+          : Image.file(_image!),
     ));
 
     stackChildren.addAll(renderBoxes(size));
@@ -178,13 +153,13 @@ class _TfliteHomeState extends State<TfliteHome> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text("Object detetction"),
+        title: Text('Object detetction'),
         backgroundColor: Colors.red,
       ),
       floatingActionButton: FloatingActionButton(
         child: Icon(Icons.image),
         backgroundColor: Colors.red,
-        tooltip: "Pick Image from gallery",
+        tooltip: 'Pick Image from gallery',
         onPressed: selectFromImagePicker,
       ),
       body: Stack(

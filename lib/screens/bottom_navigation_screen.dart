@@ -13,7 +13,6 @@ import 'package:lili_store/screens/setting_screen.dart';
 import 'package:lili_store/screens/welcome_screen.dart';
 import 'package:lili_store/utils/colors.dart';
 import 'package:provider/provider.dart';
-import 'package:tflite/tflite.dart';
 
 class BottomNavigationScreen extends StatefulWidget {
   final int? index;

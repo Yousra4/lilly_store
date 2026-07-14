@@ -1,8 +1,8 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
-import 'dart:io';
-import 'dart:async';
-import 'package:tflite/tflite.dart';
+import 'package:lili_store/utils/tflite_image_classifier.dart';
 
 class HomePage extends StatefulWidget {
   @override
@@ -10,33 +10,43 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
-  PickedFile? _image;
-  bool _loading =false ; 
-  List<dynamic>?_outputs;
+  XFile? _image;
+  bool _loading = false;
+  List<dynamic>? _outputs;
 
+  TfliteImageClassifier? _classifier;
+  final ImagePicker _picker = ImagePicker();
+
+  @override
   void initState() {
     super.initState();
     _loading = true;
-    
     loadModel().then((value) {
       setState(() {
         _loading = false;
       });
     });
-}
+  }
 
+  @override
+  void dispose() {
+    _classifier?.close();
+    super.dispose();
+  }
 
-//Load the Tflite model
-loadModel() async {
-    await Tflite.loadModel(
-      model: "assets/model_unquant.tflite",
-      labels: "assets/labels.txt",
+  Future<void> loadModel() async {
+    _classifier?.close();
+    _classifier = await TfliteImageClassifier.load(
+      'assets/model_unquant.tflite',
+      'assets/labels.txt',
     );
-}
+  }
 
-classifyImage(image) async {
-    var output = await Tflite.runModelOnImage(
-      path: image.path,
+  Future<void> classifyImage(XFile image) async {
+    final c = _classifier;
+    if (c == null) return;
+    final output = c.classifyFile(
+      File(image.path),
       numResults: 2,
       threshold: 0.5,
       imageMean: 127.5,
@@ -44,13 +54,13 @@ classifyImage(image) async {
     );
     setState(() {
       _loading = false;
-      //Declare List _outputs in the class which will be used to show the classified classs name and confidence
       _outputs = output;
     });
   }
-  Future pickImage() async {
-    var image = await _picker.getImage(source: ImageSource.gallery);
-    if (image == null) return null;
+
+  Future<void> pickImage() async {
+    var image = await _picker.pickImage(source: ImageSource.gallery);
+    if (image == null) return;
     setState(() {
       _loading = true;
       _image = image;
@@ -58,69 +68,18 @@ classifyImage(image) async {
     classifyImage(image);
   }
 
-
-  final ImagePicker _picker = ImagePicker();
-
-    @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      
-      appBar: AppBar(
-        title: const Text('Image Classification'),
-        backgroundColor: Colors.purple,
-        
-      ),
-      body: _loading
-          ? Container(
-              alignment: Alignment.center,
-              child: CircularProgressIndicator(),
-            )
-          : Container(
-                      
-                width: MediaQuery.of(context).size.width,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    _image == null ? Container() : Image.file(File(_image!.path)),
-                    SizedBox(
-                      height: 20,
-                    ),
-                    _outputs != null
-                        ? Text('${_outputs![0]["label"]}',
-                            style: TextStyle(
-                              color: Colors.black,
-                              fontSize: 20.0,
-                              background: Paint()..color = Colors.white,
-                            ),
-                          )
-                        : Container()
-                  ],
-                ),
-              ),
-          
-      floatingActionButton: FloatingActionButton(
-        onPressed: _optiondialogbox,
-        backgroundColor: Colors.purple,
-        child: Icon(Icons.image),
-      ),
-    );
-  }
-
-  //camera method
   Future<void> _optiondialogbox() {
-    return showDialog(
+    return showDialog<void>(
         context: context,
         builder: (BuildContext context) {
           return AlertDialog(
             backgroundColor: Colors.purple,
-            
             content: SingleChildScrollView(
               child: ListBody(
                 children: <Widget>[
                   GestureDetector(
                     child: Text(
-                      "Take a Picture",
+                      'Take a Picture',
                       style: TextStyle(color: Colors.white, fontSize: 20.0),
                     ),
                     onTap: openCamera,
@@ -128,7 +87,7 @@ classifyImage(image) async {
                   Padding(padding: EdgeInsets.all(10.0)),
                   GestureDetector(
                     child: Text(
-                      "Select image ",
+                      'Select image ',
                       style: TextStyle(color: Colors.white, fontSize: 20.0),
                     ),
                     onTap: openGallery,
@@ -140,22 +99,63 @@ classifyImage(image) async {
         });
   }
 
-  Future openCamera() async {
-    var image = await _picker.getImage(source: ImageSource.camera);
+  Future<void> openCamera() async {
+    var image = await _picker.pickImage(source: ImageSource.camera);
 
     setState(() {
-      _image = image ;
+      _image = image;
     });
   }
 
-  //camera method
-  Future openGallery() async {
-    var piture = await _picker.getImage(source: ImageSource.gallery);
+  Future<void> openGallery() async {
+    var picture = await _picker.pickImage(source: ImageSource.gallery);
+    if (picture == null) return;
     setState(() {
-      _image = piture;
-    }
-     
+      _image = picture;
+    });
+    classifyImage(picture);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Image Classification'),
+        backgroundColor: Colors.purple,
+      ),
+      body: _loading
+          ? Container(
+              alignment: Alignment.center,
+              child: CircularProgressIndicator(),
+            )
+          : Container(
+              width: MediaQuery.of(context).size.width,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  _image == null
+                      ? Container()
+                      : Image.file(File(_image!.path)),
+                  SizedBox(height: 20),
+                  _outputs != null && _outputs!.isNotEmpty
+                      ? Text(
+                          '${_outputs![0]['label']}',
+                          style: TextStyle(
+                            color: Colors.black,
+                            fontSize: 20.0,
+                            background: Paint()..color = Colors.white,
+                          ),
+                        )
+                      : Container()
+                ],
+              ),
+            ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: _optiondialogbox,
+        backgroundColor: Colors.purple,
+        child: Icon(Icons.image),
+      ),
     );
-    classifyImage(piture);
   }
 }

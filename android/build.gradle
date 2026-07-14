@@ -1,20 +1,78 @@
-buildscript {
-    ext.kotlin_version = '1.6.10'
-    repositories {
-        google()
-        mavenCentral()
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.2.2'
-        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-    }
-}
-
 allprojects {
     repositories {
         google()
         mavenCentral()
+    }
+}
+
+subprojects { project ->
+    // Compatibility shim for legacy plugins still using the removed `compile` configuration.
+    if (!project.dependencies.metaClass.respondsTo(project.dependencies, 'compile', Object)) {
+        project.dependencies.metaClass.compile = { Object dependencyNotation ->
+            delegate.add('implementation', dependencyNotation)
+        }
+    }
+
+    def configureAndroidJvm17 = {
+        def androidExtension = project.extensions.findByName('android')
+        if (androidExtension != null) {
+            androidExtension.compileOptions {
+                sourceCompatibility JavaVersion.VERSION_17
+                targetCompatibility JavaVersion.VERSION_17
+            }
+        }
+    }
+
+    project.plugins.withId('com.android.library') {
+        configureAndroidJvm17()
+        def androidExtension = project.extensions.findByName('android')
+        if (androidExtension != null && androidExtension.hasProperty('namespace') && !androidExtension.namespace) {
+            def manifestFile = project.file('src/main/AndroidManifest.xml')
+            if (manifestFile.exists()) {
+                def manifest = new XmlSlurper(false, false).parse(manifestFile)
+                def manifestPackage = manifest.@package?.text()
+                if (manifestPackage) {
+                    androidExtension.namespace = manifestPackage
+                }
+            }
+        }
+    }
+
+    project.plugins.withId('com.android.application') {
+        configureAndroidJvm17()
+    }
+
+    def configureKotlinJvm17 = {
+        project.tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach { task ->
+            task.kotlinOptions {
+                jvmTarget = JavaVersion.VERSION_17.toString()
+            }
+        }
+    }
+
+    project.plugins.withId('org.jetbrains.kotlin.android') {
+        configureKotlinJvm17()
+    }
+    project.plugins.withId('kotlin-android') {
+        configureKotlinJvm17()
+    }
+
+    project.afterEvaluate {
+        def androidExt = project.extensions.findByName('android')
+        if (androidExt == null) {
+            return
+        }
+        try {
+            def cur = androidExt.hasProperty('compileSdk') ? androidExt.compileSdk : androidExt.compileSdkVersion
+            if (cur == null || (cur instanceof Integer && cur < 30)) {
+                if (androidExt.hasProperty('compileSdk')) {
+                    androidExt.compileSdk = 36
+                } else {
+                    androidExt.compileSdkVersion 36
+                }
+            }
+        } catch (Exception ignored) {
+        }
     }
 }
 
@@ -26,6 +84,11 @@ subprojects {
     project.evaluationDependsOn(':app')
 }
 
-task clean(type: Delete) {
-    delete rootProject.buildDir
+tasks.register("clean", Delete) {
+    delete rootProject.layout.buildDirectory
 }
+//java {
+//    toolchain {
+//        languageVersion = JavaLanguageVersion.of(17)
+//    }
+//}

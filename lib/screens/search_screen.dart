@@ -7,7 +7,6 @@ import 'package:flutter_spinkit/flutter_spinkit.dart';
 import 'package:flutter_vision/flutter_vision.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:image_cropper/image_cropper.dart';
-import 'package:image_cropping/image_cropping.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:lili_store/models/cart_model.dart';
 import 'package:lili_store/models/menu_model.dart';
@@ -15,11 +14,7 @@ import 'package:lili_store/providers/user_provider.dart';
 import 'package:lili_store/providers/validator_provider.dart';
 import 'package:lili_store/screens/menu_item_screen.dart';
 import 'package:lili_store/screens/qr_page.dart';
-import 'package:lili_store/screens/scanner_screen.dart';
-import 'package:lili_store/screens/tfmodel.dart';
 import 'package:lili_store/screens/welcome_screen.dart';
-import 'package:lili_store/screens/yolo_detect.dart';
-import 'package:lili_store/screens/yolo_vision.dart';
 import 'package:lili_store/utils/HexColor.dart';
 import 'package:lili_store/utils/colors.dart';
 import 'package:lili_store/utils/service.dart';
@@ -27,14 +22,11 @@ import 'package:lili_store/widgets/camera_widget.dart';
 import 'package:lili_store/widgets/decoration_styles.dart';
 import 'package:palette_generator/palette_generator.dart';
 import 'package:provider/provider.dart';
-import 'package:tflite/tflite.dart';
 import 'dart:async';
-import 'dart:math' as math;
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 import 'package:image/image.dart' as img;
 
-import 'package:collection/collection.dart';
 import 'package:colornames/colornames.dart';
 
 class SearchScreen extends StatefulWidget {
@@ -207,7 +199,7 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
 
-  Future<Widget?> classifyImage(File image,CroppedFile? pickedFile) async {
+  Future<void> classifyImage(File image,CroppedFile? pickedFile) async {
 
     _scannedCategory = null;
     _scannedColor = [];
@@ -221,23 +213,6 @@ class _SearchScreenState extends State<SearchScreen> {
     // print(res);  //[{box: [80.1781005859375, 37.40983581542969, 229.7254638671875, 235.29388427734375, 0.7955854535102844], tag: skirt}]
     try{
     if (res is List<Map<String, dynamic>>) {
-      // Convert box coordinates to CustomPaint format
-      List<Widget> boxes = res.map((box) {
-        return Positioned(
-          left: box['box'][0],
-          top: box['box'][1],
-          width: box['box'][2] - box['box'][0],
-          height: box['box'][3] - box['box'][1],
-          child: Container(
-            decoration: BoxDecoration(
-              // border: Border.all(
-              //   color: Colors.red,
-              //   width: 2,
-              // ),
-            ),
-          ),
-        );
-      }).toList();
       // Crop the detected object from the input image
       var detectedObject = img.copyCrop(
           i!,
@@ -276,15 +251,8 @@ class _SearchScreenState extends State<SearchScreen> {
       print(secondaryColor);
 
       _scannedCategory = res[0]['tag'];
-      if(dominantColor!=null){
-        _scannedColor = [dominantColor];
-
-      }
-      if(secondaryColor!=null){
-
-        _scannedColor.add(secondaryColor);
-
-      }
+      _scannedColor = [dominantColor];
+      _scannedColor.add(secondaryColor);
       getProductScanned();
 
         // Display detected object and its dominant color
@@ -3611,13 +3579,9 @@ class _SearchScreenState extends State<SearchScreen> {
   //   );
   // }
 
-  loadModelColors() async {
-    //this function loads our model
-    await Tflite.loadModel(
-      model: 'assets/color_model/model_unquant.tflite',
-      labels: 'assets/color_model/labels.txt',
-    );
-  }
+  /// Reserved for a secondary color classifier using `tflite_flutter`
+  /// ([TfliteImageClassifier]) if you add explicit color-model inference.
+  Future<void> loadModelColors() async {}
 
   pickImage() async {
     //this function to grab the image from camera
@@ -3659,79 +3623,44 @@ class _SearchScreenState extends State<SearchScreen> {
   Uint8List? imageBytes;
 
   Future<void> _cropImage() async {
-    if (_image != null) {
-      imageBytes = await _image.readAsBytes();
+    imageBytes = await _image.readAsBytes();
 
-      final croppedFile = await ImageCropper().cropImage(
-        sourcePath: _image.path,
-        compressFormat: ImageCompressFormat.jpg,
-        compressQuality: 100,
+    final croppedFile = await ImageCropper().cropImage(
+      sourcePath: _image.path,
+      compressFormat: ImageCompressFormat.jpg,
+      compressQuality: 100,
 
-        uiSettings: [
-          AndroidUiSettings(
-              toolbarTitle: 'Cropper',
-              toolbarWidgetColor: CustomColors.MainColor,
-              initAspectRatio: CropAspectRatioPreset.original,
-              hideBottomControls: true,
-              lockAspectRatio: false
-          ),
-          IOSUiSettings(
-            title: 'Cropper',
-          ),
-          WebUiSettings(
-            context: context,
-            presentStyle: CropperPresentStyle.dialog,
-            boundary: const CroppieBoundary(
-              width: 520,
-              height: 520,
-            ),
-            viewPort:
-            const CroppieViewPort(width: 480, height: 480, type: 'circle'),
-            enableExif: false,
-            enableZoom: false,
-            showZoomer: false,
-            enableOrientation: false,
-            enforceBoundary: true
-
-
-          ),
-        ],
-      );
-      // final croppedFile = await ImageCropping.cropImage(
-      //     context: context,
-      //     imageBytes: imageBytes!,
-      //     onImageDoneListener: (data) {
-      //       setState(
-      //             () {
-      //           imageBytes = data;
-      //         },
-      //       );
-      //     },
-      //     customAspectRatios: [
-      //       CropAspectRatio(
-      //         ratioX: 4,
-      //         ratioY: 5,
-      //       ),
-      //     ],
-      //     onImageStartLoading: showLoader,
-      //     onImageEndLoading: hideLoader,
-      //     visibleOtherAspectRatios: true,
-      //     squareBorderWidth: 2,
-      //     isConstrain: false,
-      //     squareCircleColor: CustomColors.SecondColor,
-      //     defaultTextColor: CustomColors.black,
-      //     selectedTextColor: CustomColors.MainColor,
-      //     colorForWhiteSpace: CustomColors.white,
-      //     makeDarkerOutside: true,
-      //     outputImageFormat: OutputImageFormat.jpg,
-      //     encodingQuality: 10);
-      if (croppedFile != null) {
-        setState(() {
-          _croppedFile = croppedFile;
-          scanner = true;
-        });
-        classifyImage(File(_croppedFile!.path),_croppedFile!);
-      }
+      uiSettings: [
+        AndroidUiSettings(
+            toolbarTitle: 'Cropper',
+            toolbarWidgetColor: CustomColors.MainColor,
+            initAspectRatio: CropAspectRatioPreset.original,
+            hideBottomControls: true,
+            lockAspectRatio: false
+        ),
+        IOSUiSettings(
+          title: 'Cropper',
+        ),
+        WebUiSettings(
+          context: context,
+          presentStyle: WebPresentStyle.dialog,
+          size: const CropperSize(width: 520, height: 520),
+          checkOrientation: false,
+          zoomable: false,
+          zoomOnTouch: false,
+          zoomOnWheel: false,
+          rotatable: false,
+          scalable: false,
+          viewwMode: WebViewMode.mode_1,
+        ),
+      ],
+    );
+    if (croppedFile != null) {
+      setState(() {
+        _croppedFile = croppedFile;
+        scanner = true;
+      });
+      classifyImage(File(_croppedFile!.path),_croppedFile!);
     }
   }
 
@@ -6154,98 +6083,6 @@ class _SearchScreenState extends State<SearchScreen> {
     );
   }
 
-  Future<void> _analyzeColors(CroppedFile? pickedFile) async {
-    // PickedFile? pickedFile =
-    // await ImagePicker().getImage(source: ImageSource.camera);
-    _selectedColor = null;
-    if (pickedFile != null) {
-      Uint8List bytes = await pickedFile.readAsBytes();
-      ui.Image image = await loadImage(bytes);
-
-      int width = image.width;
-      int height = image.height;
-      int centerX = width ~/ 2;
-      int centerY = height ~/ 2;
-
-      int startX = centerX - (width ~/ 6);
-      int startY = 0;
-      int endX = centerX + (width ~/ 6);
-      int endY = height;
-
-      List<Point<int>> points =
-      _generateRandomPoints(startX, startY, endX, endY, 150);
-      for (Point<int> point in points) {
-        Color color = await getColorAtPixel(image, point);
-        _colors.add(color);
-      }
-
-      Map<String, List<Color>> groups =
-      groupBy(_colors, (color) => color.toString());
-      List<List<Color>> sortedGroups = groups.values.toList()
-        ..sort((a, b) => b.length.compareTo(a.length));
-      List<Color> mostRepeatedColors = sortedGroups.first;
-      print(mostRepeatedColors);
-      _color = getColorName(mostRepeatedColors[0]);
-      _selectedColor = mostRepeatedColors[0];
-      getProduct();
-    }
-  }
-
-  Future<void> _analyzeColorsHeight(CroppedFile? pickedFile) async {
-    // PickedFile? pickedFile =
-    // await ImagePicker().getImage(source: ImageSource.camera);
-    _selectedColor = null;
-    if (pickedFile != null) {
-      Uint8List bytes = await pickedFile.readAsBytes();
-      ui.Image image = await loadImage(bytes);
-
-      int width = image.width;
-      int height = image.height;
-      int centerX = width ~/ 2;
-      int centerY = height ~/ 2;
-
-      int startX = centerX - (width ~/ 6);
-      int startY = centerY - (height ~/ 6);
-      int endX = centerX + (width ~/ 6);
-      int endY = centerY + (height ~/ 6);
-
-      List<Point<int>> points =
-      _generateRandomPoints(startX, startY, endX, endY, 100);
-      for (Point<int> point in points) {
-        Color color = await getColorAtPixel(image, point);
-        _colors.add(color);
-      }
-
-      Map<String, List<Color>> groups =
-      groupBy(_colors, (color) => color.toString());
-      List<List<Color>> sortedGroups = groups.values.toList()
-        ..sort((a, b) => b.length.compareTo(a.length));
-      List<Color> mostRepeatedColors = sortedGroups.first;
-      print(mostRepeatedColors);
-      _color = getColorName(mostRepeatedColors[0]);
-      _selectedColor = mostRepeatedColors[0];
-      getProduct();
-    }
-  }
-
-  List<Point<int>> _generateRandomPoints(
-      int startX, int startY, int endX, int endY, int count) {
-    math.Random random = math.Random();
-    List<Point<int>> points = [];
-    for (int i = 0; i < count; i++) {
-      int x = startX + random.nextInt(endX - startX);
-      int y = startY + random.nextInt(endY - startY);
-      points.add(Point(x, y));
-    }
-    return points;
-  }
-
-  Future<ui.Image> loadImage(Uint8List bytes) async {
-    ui.Codec codec = await ui.instantiateImageCodec(bytes);
-    ui.FrameInfo frameInfo = await codec.getNextFrame();
-    return frameInfo.image;
-  }
-
   getColorVal(String color){
     if(color == "Red"){
       return Colors.red;
@@ -6288,7 +6125,7 @@ class _SearchScreenState extends State<SearchScreen> {
     }else if(color == "Grey"){
       return Colors.grey;
     }
-
+    return null;
   }
 
   Color? getColorValComp(String color){
@@ -6333,7 +6170,7 @@ class _SearchScreenState extends State<SearchScreen> {
     }else if(color == "Grey"){
       return Colors.grey;
     }
-
+    return null;
   }
 
   double checkColor(Color color1,Color color2){
@@ -6348,7 +6185,6 @@ class _SearchScreenState extends State<SearchScreen> {
       return Colors.transparent;
     }
     int width = image.width;
-    int height = image.height;
     int pixelIndex = (point.y * width + point.x) * 4;
     int r = byteData.getUint8(pixelIndex);
     int g = byteData.getUint8(pixelIndex + 1);
@@ -6360,7 +6196,7 @@ class _SearchScreenState extends State<SearchScreen> {
     String colorName = ColorNames.guess(hexCode);
     print(colorName);
     color = colorName;
-    return colorName ?? "Unknown";
+    return colorName;
   }
 
   void noResult() {
